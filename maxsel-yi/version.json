@@ -1,11 +1,12 @@
 {
-  "exe": "https://github.com/mlunq23/maxsel-actualizaciones/raw/main/maxsel-yi/MaxselYI-4.37.exe",
-  "fecha": "2026-11-16",
-  "firma": "708be78123be6a39aa9931441367eb3375bfe625b191fa0a6fe22766aad51819f8151f1a7f6b50ed3a8241782e93e53dfd300a71db0e73f7d9f504b6b124e10d",
+  "exe": "https://github.com/mlunq23/maxsel-actualizaciones/raw/main/maxsel-yi/MaxselYI-4.38.exe",
+  "fecha": "2026-11-28",
+  "firma": "c0f3e3f7a7a0da8f866531834419f7c7397cb3c99100be8ba053f9b625b0c5fb4be5263e3c516465df403c07ee2e410ef6fcced2f9ce4fa224fac5260c35ad0f",
   "notas": [
-    "Las cajas ya no se quedan con pantallas de versiones viejas guardadas."
+    "Técnico que preparó y vendedor asignado en cada equipo (quedan fijos).",
+    "Mis ventas: la cajera ve también lo que cobró de los vendedores y puede buscar cualquier ticket por número."
   ],
-  "sha256": "4caf76b5e74364ff14fd0e6b77bf584872f6daa1f25df0e3e20597af96449697",
-  "tamano": 14189568,
-  "version": "4.37"
+  "sha256": "68a1e505f00f651e74d4699fc636a72a94227201302c807f1d920c3178c29f59",
+  "tamano": 14197248,
+  "version": "4.38"
 }
