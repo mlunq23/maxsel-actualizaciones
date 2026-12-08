@@ -40,10 +40,10 @@
   "winSha": "e49b28cd15b51d78141426619c67675e6eb2a03f8de8b3f8115ee8ad359d4d71"
  },
  "gym": {
-  "ver": "1.16.8",
-  "notas": "Botón \"Ajustar para torniquete\" en Configuración → Lector facial: pulso corto para que pasen varias personas seguidas sin que se trabe. Copia del ticket para el gimnasio y pantalla de acceso más visual.",
-  "win": "MaxselGimnasios-1.16.8-windows.zip",
-  "winSha": "b196c9785272f1c0d3dd3676f76981ec1723b53946ae7b625ddb279e7b10a857"
+  "ver": "1.16.9",
+  "notas": "Si la misma persona pasa 2-3 veces seguidas, sale en la pantalla de acceso cada vez (solo se cuenta una visita). Ajuste del lector para torniquete.",
+  "win": "MaxselGimnasios-1.16.9-windows.zip",
+  "winSha": "887ac871ed925416a8f071f0905706b9c0bb8bec302cd82214e86fc953276888"
  },
  "comedor": {
   "ver": "4.11.0",
