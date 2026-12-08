@@ -40,10 +40,10 @@
   "winSha": "e49b28cd15b51d78141426619c67675e6eb2a03f8de8b3f8115ee8ad359d4d71"
  },
  "gym": {
-  "ver": "1.16.7",
-  "notas": "Pregunta si imprimir una copia del ticket para el gimnasio. Esc cierra cualquier ventana. Pantalla de acceso con foto más chica, letras más grandes y la membresía activa o por vencer en grande.",
-  "win": "MaxselGimnasios-1.16.7-windows.zip",
-  "winSha": "fca931bf598daf310a2a073ff0b0a072a550597799fa8cad530fe9c0053e3cbc"
+  "ver": "1.16.8",
+  "notas": "Botón \"Ajustar para torniquete\" en Configuración → Lector facial: pulso corto para que pasen varias personas seguidas sin que se trabe. Copia del ticket para el gimnasio y pantalla de acceso más visual.",
+  "win": "MaxselGimnasios-1.16.8-windows.zip",
+  "winSha": "b196c9785272f1c0d3dd3676f76981ec1723b53946ae7b625ddb279e7b10a857"
  },
  "comedor": {
   "ver": "4.11.0",
