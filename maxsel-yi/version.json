@@ -1,12 +1,11 @@
 {
-  "exe": "https://github.com/mlunq23/maxsel-actualizaciones/raw/main/maxsel-yi/MaxselYI-4.38.exe",
-  "fecha": "2026-11-28",
-  "firma": "c0f3e3f7a7a0da8f866531834419f7c7397cb3c99100be8ba053f9b625b0c5fb4be5263e3c516465df403c07ee2e410ef6fcced2f9ce4fa224fac5260c35ad0f",
+  "exe": "https://github.com/mlunq23/maxsel-actualizaciones/raw/main/maxsel-yi/MaxselYI-4.39.exe",
+  "fecha": "2026-12-08",
+  "firma": "0896de22e64b1a8c878422c5f6621578e95f27f2bcc3682d7177cb89ebc50307c956926ee21fd30ec6fa25553a66d3cde391458a43611c659133c5250684230f",
   "notas": [
-    "Técnico que preparó y vendedor asignado en cada equipo (quedan fijos).",
-    "Mis ventas: la cajera ve también lo que cobró de los vendedores y puede buscar cualquier ticket por número."
+    "Si una caja adicional pide licencia, ahora se puede conectar a la computadora principal desde esa misma pantalla."
   ],
-  "sha256": "68a1e505f00f651e74d4699fc636a72a94227201302c807f1d920c3178c29f59",
-  "tamano": 14197248,
-  "version": "4.38"
+  "sha256": "965b2f7db6245a5fe67e570cfd3e85ee79114b739f44b76cc134714f98273df5",
+  "tamano": 14199296,
+  "version": "4.39"
 }
