@@ -40,10 +40,10 @@
   "winSha": "e49b28cd15b51d78141426619c67675e6eb2a03f8de8b3f8115ee8ad359d4d71"
  },
  "gym": {
-  "ver": "1.16.10",
-  "notas": "Al buscar un cliente para abonar (y en otras ventanas) la lista de resultados se ve completa y grande. La misma persona que pasa seguido sale en pantalla cada vez.",
-  "win": "MaxselGimnasios-1.16.10-windows.zip",
-  "winSha": "9c02057ba5e6b63449be2b397959fdf010ffde285f1425b8ca090fed7a9c1bea"
+  "ver": "1.17.0",
+  "notas": "Las promociones de membresía ahora son precios fijos por plan (ej. Estudiante Mensual $500). Las de porcentaje se convirtieron solas a precio fijo; revisa los precios en Membresías y promos.",
+  "win": "MaxselGimnasios-1.17.0-windows.zip",
+  "winSha": "5c521deed2c3014c030deb71099ead8157926798606edb4d0adb2c8f1cac082e"
  },
  "comedor": {
   "ver": "4.11.0",
