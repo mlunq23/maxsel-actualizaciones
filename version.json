@@ -40,10 +40,10 @@
   "winSha": "e49b28cd15b51d78141426619c67675e6eb2a03f8de8b3f8115ee8ad359d4d71"
  },
  "gym": {
-  "ver": "1.17.0",
-  "notas": "Las promociones de membresía ahora son precios fijos por plan (ej. Estudiante Mensual $500). Las de porcentaje se convirtieron solas a precio fijo; revisa los precios en Membresías y promos.",
-  "win": "MaxselGimnasios-1.17.0-windows.zip",
-  "winSha": "5c521deed2c3014c030deb71099ead8157926798606edb4d0adb2c8f1cac082e"
+  "ver": "1.17.1",
+  "notas": "Nueva promoción Familiar: 3 o más integrantes con precio fijo por persona; cada integrante recibe su membresía. Promociones con precio fijo por plan.",
+  "win": "MaxselGimnasios-1.17.1-windows.zip",
+  "winSha": "1d371d26c54eca8d3bf17fe2be7637dd91564913f8b8ecc693a746c99f76dfb5"
  },
  "comedor": {
   "ver": "4.11.0",
