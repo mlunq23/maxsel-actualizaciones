@@ -1,11 +1,11 @@
 {
-  "exe": "https://github.com/mlunq23/maxsel-actualizaciones/raw/main/maxsel-yi/MaxselYI-4.39.exe",
-  "fecha": "2026-12-08",
-  "firma": "0896de22e64b1a8c878422c5f6621578e95f27f2bcc3682d7177cb89ebc50307c956926ee21fd30ec6fa25553a66d3cde391458a43611c659133c5250684230f",
+  "exe": "https://raw.githubusercontent.com/mlunq23/maxsel-actualizaciones/main/maxsel-yi/MaxselYI-4.44.exe",
+  "fecha": "2026-12-12",
+  "firma": "92dfa54da95f48f24c069c8fb617177fe9ac6785bf1171a1e9359518291d07aeb16bfecfc38806a51cb4f4458e7e2e05f8121c0b05887e9776464220df731b0d",
   "notas": [
-    "Si una caja adicional pide licencia, ahora se puede conectar a la computadora principal desde esa misma pantalla."
+    "Etiquetas iguales con o sin precio e impresión directa; ventas a domicilio en la caja con aviso cada 5 minutos y repartidor escrito a mano; salvaguarda por cajero; reporte de retiros de efectivo y pendientes por cobrar; ya no se abre con la sesión de otro usuario"
   ],
-  "sha256": "965b2f7db6245a5fe67e570cfd3e85ee79114b739f44b76cc134714f98273df5",
-  "tamano": 14199296,
-  "version": "4.39"
+  "sha256": "83c24a6033b02839ccbef20468b4dfb8492d28c6f7a6ca308dc87de710dca2d7",
+  "tamano": 14238208,
+  "version": "4.44"
 }
