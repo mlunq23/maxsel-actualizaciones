@@ -1,19 +1,19 @@
 {
  "pos": {
-  "ver": "1.58",
-  "notas": "Nuevo reporte Historial de inventario: entradas, mermas, ajustes y conteos con filtros por fecha, producto, tipo y empleado\nReportes en hoja carta\nCafe y Restaurante con nuevo color naranja mandarina\nEl logo de Maxsel ahora sale en blanco sobre el color del sistema, sin recuadro blanco\nMaxsel Abarrotes en color azul, igual que Tienda\nCada giro con su propio sistema: Maxsel Cafe, Maxsel Restaurante, Maxsel Tienda (negocios varios) y Maxsel Abarrotes\nCafeteria: sin separador de tiempos, sin mapa de mesas y con una impresora de barra\nRestaurante: al entrar abre mesas y cuentas\nAl abrir turno solo pide el valor del dolar y el fondo en pesos",
-  "apk": "MaxselPOS-1.58.apk",
-  "apkSha": "2f1a22933d9d4bf5bb67f04e3eca3ad2b365d3081c61c0480d9471eaab295b8c",
-  "win": "MaxselPOS-1.58-windows.zip",
-  "winSha": "07c971019dd3155c13cabf9e9ac51c810d292f5a9478d707d7673fac9451a968"
+  "ver": "1.59",
+  "notas": "Cierre de turno: ahora pregunta pesos, dolares y lo cobrado con tarjeta, y el corte compara la tarjeta declarada contra el sistema\nCancelaciones: las cuentas guardadas ya no se limpian completas, se cancela producto por producto con motivo y sale el aviso de cancelacion en cocina, pantalla o impresora; al quedar vacia la mesa pregunta si se elimina\nMenu nuevo Alertas de seguridad (solo administrador): cancelaciones con motivo, cortesias, descuentos y productos eliminados\nMenu nuevo Cortes de caja: toca un corte para ver el desglose completo\nEstilo nuevo de la pantalla de venta: Fotos, con botones de cantidad en el ticket y cobro mas simple (Ajustes, Giro y estilo)\nAl agregar la foto de un producto el sistema la recorta sola y deja acomodarla\nFotos de productos: ya se ven en la pantalla de venta en tablets con navegador interno viejo\nImpresora termica Bluetooth directa: imprime sin RawBT ni otras apps (Ajustes, Impresora y cajon, Elegir impresora)\nNuevo reporte Historial de inventario: entradas, mermas, ajustes y conteos con filtros por fecha, producto, tipo y empleado\nReportes en hoja carta\nCafe y Restaurante con nuevo color naranja mandarina\nEl logo de Maxsel ahora sale en blanco sobre el color del sistema, sin recuadro blanco\nMaxsel Abarrotes en color azul, igual que Tienda\nCada giro con su propio sistema: Maxsel Cafe, Maxsel Restaurante, Maxsel Tienda (negocios varios) y Maxsel Abarrotes\nCafeteria: sin separador de tiempos, sin mapa de mesas y con una impresora de barra\nRestaurante: al entrar abre mesas y cuentas\nAl abrir turno solo pide el valor del dolar y el fondo en pesos",
+  "apk": "MaxselPOS-1.59.apk",
+  "apkSha": "64160356e266d137c9786c4b4c424fa590a3a6d291063346536184f35602d678",
+  "win": "MaxselPOS-1.59-windows.zip",
+  "winSha": "294fc646fd37fceb4439e96be807088530905817100f625e6d802a79ed6e955c"
  },
  "nube": {
-  "ver": "1.49",
-  "notas": "Nuevo reporte Historial de inventario: entradas, mermas, ajustes y conteos con filtros por fecha, producto, tipo y empleado\nReportes en hoja carta\nCafe y Restaurante con nuevo color naranja mandarina\nEl logo de Maxsel ahora sale en blanco sobre el color del sistema, sin recuadro blanco\nMaxsel Abarrotes en color azul, igual que Tienda\nCada giro con su propio sistema: Maxsel Cafe, Maxsel Restaurante, Maxsel Tienda (negocios varios) y Maxsel Abarrotes\nCafeteria: sin separador de tiempos, sin mapa de mesas y con una impresora de barra\nRestaurante: al entrar abre mesas y cuentas\nAl abrir turno solo pide el valor del dolar y el fondo en pesos",
-  "apk": "MaxselPOS-Nube-1.49.apk",
-  "apkSha": "1065dee5ceb9543fba11a431d500d1aa69033b21df1c6e09183b6a575eacba4b",
-  "win": "MaxselPOS-Nube-1.49-windows.zip",
-  "winSha": "af8066217a808694d9ed75c3d1aeb839ce195bc8f5655d67462664b02a3ca0e9"
+  "ver": "1.50",
+  "notas": "Cierre de turno: ahora pregunta pesos, dolares y lo cobrado con tarjeta, y el corte compara la tarjeta declarada contra el sistema\nCancelaciones: las cuentas guardadas ya no se limpian completas, se cancela producto por producto con motivo y sale el aviso de cancelacion en cocina, pantalla o impresora; al quedar vacia la mesa pregunta si se elimina\nMenu nuevo Alertas de seguridad (solo administrador): cancelaciones con motivo, cortesias, descuentos y productos eliminados\nMenu nuevo Cortes de caja: toca un corte para ver el desglose completo\nEstilo nuevo de la pantalla de venta: Fotos, con botones de cantidad en el ticket y cobro mas simple (Ajustes, Giro y estilo)\nAl agregar la foto de un producto el sistema la recorta sola y deja acomodarla\nFotos de productos: ya se ven en la pantalla de venta en tablets con navegador interno viejo\nImpresora termica Bluetooth directa: imprime sin RawBT ni otras apps (Ajustes, Impresora y cajon, Elegir impresora)\nNuevo reporte Historial de inventario: entradas, mermas, ajustes y conteos con filtros por fecha, producto, tipo y empleado\nReportes en hoja carta\nCafe y Restaurante con nuevo color naranja mandarina\nEl logo de Maxsel ahora sale en blanco sobre el color del sistema, sin recuadro blanco\nMaxsel Abarrotes en color azul, igual que Tienda\nCada giro con su propio sistema: Maxsel Cafe, Maxsel Restaurante, Maxsel Tienda (negocios varios) y Maxsel Abarrotes\nCafeteria: sin separador de tiempos, sin mapa de mesas y con una impresora de barra\nRestaurante: al entrar abre mesas y cuentas\nAl abrir turno solo pide el valor del dolar y el fondo en pesos",
+  "apk": "MaxselPOS-Nube-1.50.apk",
+  "apkSha": "5f4b6b8b3db82a599c17ae7ae897c0c646312923bbc2bdd13b9beee7146b46fd",
+  "win": "MaxselPOS-Nube-1.50-windows.zip",
+  "winSha": "67b095c0549058396a1bd782489dff94689ae7ee270fcd74ace7a7f0886f302a"
  },
  "hotel": {
   "ver": "1.51",
