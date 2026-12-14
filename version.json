@@ -1,19 +1,19 @@
 {
  "pos": {
-  "ver": "1.64",
-  "notas": "Producto: nuevo apartado Utilizar producto en servicio (Comedor, Rapido, Domicilio), como SoftRestaurant; en la venta solo salen los productos de ese servicio\nBotones Aplicar a toda la categoria para los servicios y para los comentarios de preparacion\nRecetas: Copiar receta de otro producto\nMenu: Comandas (mesas) se quito del menu de la caja porque ya esta el boton Comedor en la pantalla de venta\nComentarios de preparacion por producto y ajustes de impresoras agrupados",
-  "apk": "MaxselPOS-1.64.apk",
-  "apkSha": "6d7bc278fddfd35e332d81f595d310a6a94137d9694806a32ef3d5bf5809fd77",
-  "win": "MaxselPOS-1.64-windows.zip",
-  "winSha": "543a02a51376dc90d0a2230c1c535f309580c0152bf29a528b8ff4486972289f"
+  "ver": "1.65",
+  "notas": "Nuevo giro Servicios (barberia, estetica, taller, lavanderia): cobro por servicio, sin mesas ni cocina\nEn los giros Tienda, Abarrotes y Servicios ya no aparece nada de restaurante: ni en Ajustes, ni en estilos, ni en reportes\nLas funciones de restaurante quedan solo para los giros Restaurante y Cafeteria",
+  "apk": "MaxselPOS-1.65.apk",
+  "apkSha": "ba068aad8c4630a3c9a9900d56b1d7fe906eaace4333d289051b89e24ebe3629",
+  "win": "MaxselPOS-1.65-windows.zip",
+  "winSha": "0429d2964e1913079e4161f79c121151a7a7ef0d3f6f64ddc098fb023f6f729f"
  },
  "nube": {
-  "ver": "1.55",
-  "notas": "Producto: nuevo apartado Utilizar producto en servicio (Comedor, Rapido, Domicilio), como SoftRestaurant; en la venta solo salen los productos de ese servicio\nBotones Aplicar a toda la categoria para los servicios y para los comentarios de preparacion\nRecetas: Copiar receta de otro producto\nMenu: Comandas (mesas) se quito del menu de la caja porque ya esta el boton Comedor en la pantalla de venta\nComentarios de preparacion por producto y ajustes de impresoras agrupados",
-  "apk": "MaxselPOS-Nube-1.55.apk",
-  "apkSha": "dc1be29d67315bddf6b7d4342bfd0f85372aa154513d28888d83168fe6976492",
-  "win": "MaxselPOS-Nube-1.55-windows.zip",
-  "winSha": "daa57079bfeb1d7147d8af86e00a7743f460d108456460a47cbfb34c5e659690"
+  "ver": "1.56",
+  "notas": "Nuevo giro Servicios (barberia, estetica, taller, lavanderia): cobro por servicio, sin mesas ni cocina\nEn los giros Tienda, Abarrotes y Servicios ya no aparece nada de restaurante: ni en Ajustes, ni en estilos, ni en reportes\nLas funciones de restaurante quedan solo para los giros Restaurante y Cafeteria",
+  "apk": "MaxselPOS-Nube-1.56.apk",
+  "apkSha": "b4c249a6f859dff678f07515c7b2f4c2ed46bc8a64ded31f3f3839162c5156c5",
+  "win": "MaxselPOS-Nube-1.56-windows.zip",
+  "winSha": "0ef2f375a6e8f34fb01b6002373e923edb7a506919b5c645efb1c331e2a8897b"
  },
  "hotel": {
   "ver": "1.51",
