@@ -1,19 +1,19 @@
 {
  "pos": {
-  "ver": "1.63",
-  "notas": "Comentarios de preparacion como en SoftRestaurant: cada producto tiene su lista con Agregar, quitar y Copiar desde otro producto; los generales estan en el menu Modificadores y comentarios\nAjustes: Impresoras y cajon ahora junta la impresora de tickets, el cajon, las impresoras de cocina y barra y las pre-cuentas\nAjustes: Restaurante y domicilio queda solo con mesas, comer aqui o para llevar y domicilio",
-  "apk": "MaxselPOS-1.63.apk",
-  "apkSha": "3e2abadcafd799eb73e52b45c541a069896b9a004fb81f7a4a16d5c8c1a48396",
-  "win": "MaxselPOS-1.63-windows.zip",
-  "winSha": "f4491d4bf1fa96a1b868ce97c45b7db4bdd15918dac3f9691985f215b19e73d4"
+  "ver": "1.64",
+  "notas": "Producto: nuevo apartado Utilizar producto en servicio (Comedor, Rapido, Domicilio), como SoftRestaurant; en la venta solo salen los productos de ese servicio\nBotones Aplicar a toda la categoria para los servicios y para los comentarios de preparacion\nRecetas: Copiar receta de otro producto\nMenu: Comandas (mesas) se quito del menu de la caja porque ya esta el boton Comedor en la pantalla de venta\nComentarios de preparacion por producto y ajustes de impresoras agrupados",
+  "apk": "MaxselPOS-1.64.apk",
+  "apkSha": "6d7bc278fddfd35e332d81f595d310a6a94137d9694806a32ef3d5bf5809fd77",
+  "win": "MaxselPOS-1.64-windows.zip",
+  "winSha": "543a02a51376dc90d0a2230c1c535f309580c0152bf29a528b8ff4486972289f"
  },
  "nube": {
-  "ver": "1.54",
-  "notas": "Comentarios de preparacion como en SoftRestaurant: cada producto tiene su lista con Agregar, quitar y Copiar desde otro producto; los generales estan en el menu Modificadores y comentarios\nAjustes: Impresoras y cajon ahora junta la impresora de tickets, el cajon, las impresoras de cocina y barra y las pre-cuentas\nAjustes: Restaurante y domicilio queda solo con mesas, comer aqui o para llevar y domicilio",
-  "apk": "MaxselPOS-Nube-1.54.apk",
-  "apkSha": "b6486f96279d0abf69cbee0ff8c42f2b21b5089873694fea2daaa12dc508e4c6",
-  "win": "MaxselPOS-Nube-1.54-windows.zip",
-  "winSha": "630fd593d127c7008d19e8d27ef49ba3c9d75b346cfcaf5e3676e519dfd1c93b"
+  "ver": "1.55",
+  "notas": "Producto: nuevo apartado Utilizar producto en servicio (Comedor, Rapido, Domicilio), como SoftRestaurant; en la venta solo salen los productos de ese servicio\nBotones Aplicar a toda la categoria para los servicios y para los comentarios de preparacion\nRecetas: Copiar receta de otro producto\nMenu: Comandas (mesas) se quito del menu de la caja porque ya esta el boton Comedor en la pantalla de venta\nComentarios de preparacion por producto y ajustes de impresoras agrupados",
+  "apk": "MaxselPOS-Nube-1.55.apk",
+  "apkSha": "dc1be29d67315bddf6b7d4342bfd0f85372aa154513d28888d83168fe6976492",
+  "win": "MaxselPOS-Nube-1.55-windows.zip",
+  "winSha": "daa57079bfeb1d7147d8af86e00a7743f460d108456460a47cbfb34c5e659690"
  },
  "hotel": {
   "ver": "1.51",
