@@ -1,19 +1,19 @@
 {
  "pos": {
-  "ver": "1.60",
-  "notas": "Nuevo menu Insumos y recetas (tipo SoftRestaurant): catalogo de insumos por grupos, con unidad de medida (pieza, kilo, litro), presentacion de compra, costo y minimo\nEntradas de compra de insumos: suman existencia y actualizan el costo\nRecetas de productos: indica los insumos de cada producto (en piezas, gramos o mililitros) y ve el costo, el porcentaje de costo y la utilidad\nAl vender se descuentan los insumos del inventario\nInventario con filtro de Productos e Insumos",
-  "apk": "MaxselPOS-1.60.apk",
-  "apkSha": "8d2dd0f371e7994cde73bdb71f5392e2f5e485669915ac4faeb8817e3942e427",
-  "win": "MaxselPOS-1.60-windows.zip",
-  "winSha": "1781870bebe8006f952801a3fde017fb15c63df7cf48bbb3b3ea04c9a3bcc71c"
+  "ver": "1.61",
+  "notas": "Pantalla de PIN: si el PIN es incorrecto ya no se queda en Entrando, avisa PIN incorrecto y deja intentar de nuevo\nEl aviso del PIN inicial 1234 ya no aparece cuando ese PIN se cambio\nEn la pagina web de monitoreo hay un boton Salir de esta cuenta en la pantalla de PIN",
+  "apk": "MaxselPOS-1.61.apk",
+  "apkSha": "34935214e72247e5b90f838e177744cd4df2b5875c22e5eac455ab46a8c5515a",
+  "win": "MaxselPOS-1.61-windows.zip",
+  "winSha": "64f01115ee679844b58e9b7157acf7507e536994735c45b5a9bcf421e1f3015b"
  },
  "nube": {
-  "ver": "1.51",
-  "notas": "Nuevo menu Insumos y recetas (tipo SoftRestaurant): catalogo de insumos por grupos, con unidad de medida (pieza, kilo, litro), presentacion de compra, costo y minimo\nEntradas de compra de insumos: suman existencia y actualizan el costo\nRecetas de productos: indica los insumos de cada producto (en piezas, gramos o mililitros) y ve el costo, el porcentaje de costo y la utilidad\nAl vender se descuentan los insumos del inventario\nInventario con filtro de Productos e Insumos",
-  "apk": "MaxselPOS-Nube-1.51.apk",
-  "apkSha": "ec0db757ebad22ece5a51ed447d375bacc52148ca6423dc9c91a328247937b70",
-  "win": "MaxselPOS-Nube-1.51-windows.zip",
-  "winSha": "e841370e09ecc89e43fc14220f6d4366e354b5ffc92c87976f5b981b0cc36294"
+  "ver": "1.52",
+  "notas": "Pantalla de PIN: si el PIN es incorrecto ya no se queda en Entrando, avisa PIN incorrecto y deja intentar de nuevo\nEl aviso del PIN inicial 1234 ya no aparece cuando ese PIN se cambio\nEn la pagina web de monitoreo hay un boton Salir de esta cuenta en la pantalla de PIN",
+  "apk": "MaxselPOS-Nube-1.52.apk",
+  "apkSha": "09de143a2d21ee8d1cfb2763262c78d006e33d48e124707a852dc55d769a1cda",
+  "win": "MaxselPOS-Nube-1.52-windows.zip",
+  "winSha": "e949c984241eb7195e23c33a0c170b20a4af248598a9978eb230fc9513646b79"
  },
  "hotel": {
   "ver": "1.51",
