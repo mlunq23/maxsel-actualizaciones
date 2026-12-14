@@ -1,19 +1,19 @@
 {
  "pos": {
-  "ver": "1.62",
-  "notas": "Pantalla de PIN: nuevo boton Entrar con otra cuenta; si nadie sabe el PIN se sale de la cuenta escribiendo la contrasena del correo, y desde ahi se puede pedir el correo para cambiar la contrasena\nPIN incorrecto ya no se queda en Entrando\nEl aviso del PIN inicial 1234 ya no aparece cuando ese PIN se cambio",
-  "apk": "MaxselPOS-1.62.apk",
-  "apkSha": "24694967cc7a5dbeb930cc45732f6c5f82bd2d6f8b499c0de7cf03331da6fe5f",
-  "win": "MaxselPOS-1.62-windows.zip",
-  "winSha": "58cf7c84fd75f4d3ee7ec3f044ddfe33710599866372e60817c98c90f118df30"
+  "ver": "1.63",
+  "notas": "Comentarios de preparacion como en SoftRestaurant: cada producto tiene su lista con Agregar, quitar y Copiar desde otro producto; los generales estan en el menu Modificadores y comentarios\nAjustes: Impresoras y cajon ahora junta la impresora de tickets, el cajon, las impresoras de cocina y barra y las pre-cuentas\nAjustes: Restaurante y domicilio queda solo con mesas, comer aqui o para llevar y domicilio",
+  "apk": "MaxselPOS-1.63.apk",
+  "apkSha": "3e2abadcafd799eb73e52b45c541a069896b9a004fb81f7a4a16d5c8c1a48396",
+  "win": "MaxselPOS-1.63-windows.zip",
+  "winSha": "f4491d4bf1fa96a1b868ce97c45b7db4bdd15918dac3f9691985f215b19e73d4"
  },
  "nube": {
-  "ver": "1.53",
-  "notas": "Pantalla de PIN: nuevo boton Entrar con otra cuenta; si nadie sabe el PIN se sale de la cuenta escribiendo la contrasena del correo, y desde ahi se puede pedir el correo para cambiar la contrasena\nPIN incorrecto ya no se queda en Entrando\nEl aviso del PIN inicial 1234 ya no aparece cuando ese PIN se cambio",
-  "apk": "MaxselPOS-Nube-1.53.apk",
-  "apkSha": "3303f398ca9569f0ae99eeed4aa58a36d3028ed41b55060617c067557da23101",
-  "win": "MaxselPOS-Nube-1.53-windows.zip",
-  "winSha": "7992c26df88a6d382119b1350494618b363f2907850dbaa82e5ca93e30df845a"
+  "ver": "1.54",
+  "notas": "Comentarios de preparacion como en SoftRestaurant: cada producto tiene su lista con Agregar, quitar y Copiar desde otro producto; los generales estan en el menu Modificadores y comentarios\nAjustes: Impresoras y cajon ahora junta la impresora de tickets, el cajon, las impresoras de cocina y barra y las pre-cuentas\nAjustes: Restaurante y domicilio queda solo con mesas, comer aqui o para llevar y domicilio",
+  "apk": "MaxselPOS-Nube-1.54.apk",
+  "apkSha": "b6486f96279d0abf69cbee0ff8c42f2b21b5089873694fea2daaa12dc508e4c6",
+  "win": "MaxselPOS-Nube-1.54-windows.zip",
+  "winSha": "630fd593d127c7008d19e8d27ef49ba3c9d75b346cfcaf5e3676e519dfd1c93b"
  },
  "hotel": {
   "ver": "1.51",
