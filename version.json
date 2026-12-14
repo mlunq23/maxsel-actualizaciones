@@ -50,5 +50,21 @@
   "notas": "Reportes detallados (consumos, vales y ventas por turno, día, semana, mes o empleado) y tiempo configurable para volver a checar.",
   "win": "MaxselComedores-4.11.0-windows.zip",
   "winSha": "2d4afe7073bf8d5491e49203422f509d040490b9a0ae27c0e48a25be9343254f"
+ },
+ "foodpos": {
+  "ver": "1.0",
+  "notas": "Primera version de Baja FoodPOS by Maxsel: punto de venta para restaurantes y cafeterias",
+  "apk": "BajaFoodPOS-1.0.apk",
+  "apkSha": "1f9def476378a9a9aa37e1141621ffa0f78be1da4c9aaaaf053e7cec857322eb",
+  "win": "BajaFoodPOS-1.0-windows.zip",
+  "winSha": "998ab3d9aff983b38a018ead3faa1477084afc258dc9186fae44e3941f85baaa"
+ },
+ "foodposnube": {
+  "ver": "1.0",
+  "notas": "Primera version de Baja FoodPOS by Maxsel: punto de venta para restaurantes y cafeterias",
+  "apk": "BajaFoodPOS-Nube-1.0.apk",
+  "apkSha": "1b3722d9abdfc7e9d93a3a26d85ead2bcfaf4b86443410c77096995fff9ce13a",
+  "win": "BajaFoodPOS-Nube-1.0-windows.zip",
+  "winSha": "a35e6aef8c11031c8e461ad9908b7ff5e50e26ae459ee31ce04735c46fda388f"
  }
 }
