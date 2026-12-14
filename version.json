@@ -1,19 +1,19 @@
 {
  "pos": {
-  "ver": "1.61",
-  "notas": "Pantalla de PIN: si el PIN es incorrecto ya no se queda en Entrando, avisa PIN incorrecto y deja intentar de nuevo\nEl aviso del PIN inicial 1234 ya no aparece cuando ese PIN se cambio\nEn la pagina web de monitoreo hay un boton Salir de esta cuenta en la pantalla de PIN",
-  "apk": "MaxselPOS-1.61.apk",
-  "apkSha": "34935214e72247e5b90f838e177744cd4df2b5875c22e5eac455ab46a8c5515a",
-  "win": "MaxselPOS-1.61-windows.zip",
-  "winSha": "64f01115ee679844b58e9b7157acf7507e536994735c45b5a9bcf421e1f3015b"
+  "ver": "1.62",
+  "notas": "Pantalla de PIN: nuevo boton Entrar con otra cuenta; si nadie sabe el PIN se sale de la cuenta escribiendo la contrasena del correo, y desde ahi se puede pedir el correo para cambiar la contrasena\nPIN incorrecto ya no se queda en Entrando\nEl aviso del PIN inicial 1234 ya no aparece cuando ese PIN se cambio",
+  "apk": "MaxselPOS-1.62.apk",
+  "apkSha": "24694967cc7a5dbeb930cc45732f6c5f82bd2d6f8b499c0de7cf03331da6fe5f",
+  "win": "MaxselPOS-1.62-windows.zip",
+  "winSha": "58cf7c84fd75f4d3ee7ec3f044ddfe33710599866372e60817c98c90f118df30"
  },
  "nube": {
-  "ver": "1.52",
-  "notas": "Pantalla de PIN: si el PIN es incorrecto ya no se queda en Entrando, avisa PIN incorrecto y deja intentar de nuevo\nEl aviso del PIN inicial 1234 ya no aparece cuando ese PIN se cambio\nEn la pagina web de monitoreo hay un boton Salir de esta cuenta en la pantalla de PIN",
-  "apk": "MaxselPOS-Nube-1.52.apk",
-  "apkSha": "09de143a2d21ee8d1cfb2763262c78d006e33d48e124707a852dc55d769a1cda",
-  "win": "MaxselPOS-Nube-1.52-windows.zip",
-  "winSha": "e949c984241eb7195e23c33a0c170b20a4af248598a9978eb230fc9513646b79"
+  "ver": "1.53",
+  "notas": "Pantalla de PIN: nuevo boton Entrar con otra cuenta; si nadie sabe el PIN se sale de la cuenta escribiendo la contrasena del correo, y desde ahi se puede pedir el correo para cambiar la contrasena\nPIN incorrecto ya no se queda en Entrando\nEl aviso del PIN inicial 1234 ya no aparece cuando ese PIN se cambio",
+  "apk": "MaxselPOS-Nube-1.53.apk",
+  "apkSha": "3303f398ca9569f0ae99eeed4aa58a36d3028ed41b55060617c067557da23101",
+  "win": "MaxselPOS-Nube-1.53-windows.zip",
+  "winSha": "7992c26df88a6d382119b1350494618b363f2907850dbaa82e5ca93e30df845a"
  },
  "hotel": {
   "ver": "1.51",
