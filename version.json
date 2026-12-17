@@ -46,10 +46,10 @@
     "winSha": "1d371d26c54eca8d3bf17fe2be7637dd91564913f8b8ecc693a746c99f76dfb5"
   },
   "comedor": {
-    "ver": "4.12.1",
-    "win": "MaxselComedores-4.12.1-windows.zip",
-    "winSha": "1c785b02582680b9b23aed9abcd4dfa7370e5a9b0e7e8f58f54d6de43611e48f",
-    "notas": "Kiosko: el teclado para escribir el número de tarjeta ya cabe completo en pantallas chicas."
+    "ver": "4.12.2",
+    "win": "MaxselComedores-4.12.2-windows.zip",
+    "winSha": "2ea59228d9f3699dafdcaae92db35e8bf58d54e4cfb886d8361a327c1c9665f2",
+    "notas": "Kiosko listo para tablets Android (app Kiosko Comedor)."
   },
   "foodpos": {
     "ver": "1.0",
