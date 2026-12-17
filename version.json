@@ -46,10 +46,10 @@
     "winSha": "1d371d26c54eca8d3bf17fe2be7637dd91564913f8b8ecc693a746c99f76dfb5"
   },
   "comedor": {
-    "ver": "4.12.2",
-    "win": "MaxselComedores-4.12.2-windows.zip",
-    "winSha": "2ea59228d9f3699dafdcaae92db35e8bf58d54e4cfb886d8361a327c1c9665f2",
-    "notas": "Kiosko listo para tablets Android (app Kiosko Comedor)."
+    "ver": "4.12.3",
+    "win": "MaxselComedores-4.12.3-windows.zip",
+    "winSha": "6cc31a72335a315e64a0e1d450f2a4eec525ef5e793567a7ab35ee03f57b5c3b",
+    "notas": "Kiosko con semáforo: luz verde y sonido de aprobado, luz roja y sonido de error."
   },
   "foodpos": {
     "ver": "1.0",
