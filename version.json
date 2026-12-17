@@ -46,10 +46,10 @@
     "winSha": "1d371d26c54eca8d3bf17fe2be7637dd91564913f8b8ecc693a746c99f76dfb5"
   },
   "comedor": {
-    "ver": "4.12.3",
-    "win": "MaxselComedores-4.12.3-windows.zip",
-    "winSha": "6cc31a72335a315e64a0e1d450f2a4eec525ef5e793567a7ab35ee03f57b5c3b",
-    "notas": "Kiosko con semáforo: luz verde y sonido de aprobado, luz roja y sonido de error."
+    "ver": "4.13.0",
+    "win": "MaxselComedores-4.13.0-windows.zip",
+    "winSha": "a2be1177e62dd69001ab6a9b8e43a7df50feed1dada7b02b59abbf48a2178424",
+    "notas": "Semáforo físico (torreta USB con chicharra) en el kiosko de checada: verde aprobado, rojo rechazado."
   },
   "foodpos": {
     "ver": "1.0",
