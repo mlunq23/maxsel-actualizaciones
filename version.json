@@ -46,10 +46,10 @@
     "winSha": "1d371d26c54eca8d3bf17fe2be7637dd91564913f8b8ecc693a746c99f76dfb5"
   },
   "comedor": {
-    "ver": "4.12.0",
-    "win": "MaxselComedores-4.12.0-windows.zip",
-    "winSha": "c100be5f76492b0d2baca3ff68b62fe217db339a2f1753bd8bf0cb2f0caa096a",
-    "notas": "Kiosko de checada sin cajero y multicaja: cada computadora con su pantalla fija (caja comedor, tienda, kiosko o administración)."
+    "ver": "4.12.1",
+    "win": "MaxselComedores-4.12.1-windows.zip",
+    "winSha": "1c785b02582680b9b23aed9abcd4dfa7370e5a9b0e7e8f58f54d6de43611e48f",
+    "notas": "Kiosko: el teclado para escribir el número de tarjeta ya cabe completo en pantallas chicas."
   },
   "foodpos": {
     "ver": "1.0",
