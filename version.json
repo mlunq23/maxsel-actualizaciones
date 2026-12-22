@@ -46,10 +46,10 @@
     "winSha": "1d371d26c54eca8d3bf17fe2be7637dd91564913f8b8ecc693a746c99f76dfb5"
   },
   "comedor": {
-    "ver": "4.14.0",
-    "win": "MaxselComedores-4.14.0-windows.zip",
-    "winSha": "99919384393e00862cc4e26c6746760848dbeab8230363ec66ac3a7f420c0716",
-    "notas": "Buscar productos por nombre o código, reporte con hora exacta y en qué fue, comida extra confirmada, lista semanal de doble checada y formas de pago permitidas."
+    "ver": "4.14.1",
+    "win": "MaxselComedores-4.14.1-windows.zip",
+    "winSha": "6fa053307f0bd3ee23e04056ebc53e6bb322bd22eacea4a75608c1367a0800c8",
+    "notas": "Reportes con hora exacta y milisegundos; aviso de \"ya comió\" con segundos."
   },
   "foodpos": {
     "ver": "1.0",
