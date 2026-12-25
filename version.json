@@ -22,10 +22,10 @@
     "winSha": "11f57a344b15da69e28e6d7a3a8132b1a4abfa9bb084eb30a055f218ff79db8d"
   },
   "motel": {
-    "ver": "1.4.0",
-    "notas": "Ahora se llama Motel Professional Plus (by Maxsel). Monitoreo desde el celular por la nube de Maxsel (ya sin Tailscale), app de limpieza con PIN por recamarera, Terminal punto de venta móvil (Android/Sunmi 58 y 80 mm), reportes con gráficas y PDF, desglose de cada turno, búsqueda de placas, permisos por empleado y asistencia.",
-    "win": "MaxselMotel-1.4.0-windows.zip",
-    "winSha": "d529b1d0eeb4c59d54a24e1f3ad7585bfb19e5bca5ca070981f7a175f1f5d05b"
+    "ver": "1.4.1",
+    "notas": "Visitas con costo después de las gratis, Visita / Uber desde la Terminal punto de venta móvil, configuración inicial en instalaciones nuevas y cajas secundarias conectadas a la caja principal.",
+    "win": "MaxselMotel-1.4.1-windows.zip",
+    "winSha": "492e49af91c4ad4eedab8cc990586d3f2106f725a090517ed0cb528cca3d484f"
   },
   "carwash": {
     "ver": "1.7.2",
