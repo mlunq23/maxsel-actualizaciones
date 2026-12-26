@@ -22,10 +22,10 @@
     "winSha": "11f57a344b15da69e28e6d7a3a8132b1a4abfa9bb084eb30a055f218ff79db8d"
   },
   "motel": {
-    "ver": "1.5.0",
-    "notas": "El sistema ya se puede activar con correo y contraseña (una sola cuenta para el sistema y la nube). Las licencias de clave siguen funcionando igual.",
-    "win": "MaxselMotel-1.5.0-windows.zip",
-    "winSha": "c95cb4dd7f62a1b1a15f4e21c3107ae36558dcc34c7f6f4b9b7106ccbbe74773"
+    "ver": "1.5.1",
+    "notas": "Lector de huellas DigitalPersona U.are.U 4500 para la asistencia (solo requiere instalar el controlador del lector). Activación con correo y contraseña.",
+    "win": "MaxselMotel-1.5.1-windows.zip",
+    "winSha": "b1686290973bd1bc6a82fb44eaa41dccd918657c86f18784586c6c6d592ccea3"
   },
   "carwash": {
     "ver": "1.7.2",
