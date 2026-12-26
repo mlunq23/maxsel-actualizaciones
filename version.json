@@ -22,10 +22,10 @@
     "winSha": "11f57a344b15da69e28e6d7a3a8132b1a4abfa9bb084eb30a055f218ff79db8d"
   },
   "motel": {
-    "ver": "1.4.1",
-    "notas": "Visitas con costo después de las gratis, Visita / Uber desde la Terminal punto de venta móvil, configuración inicial en instalaciones nuevas y cajas secundarias conectadas a la caja principal.",
-    "win": "MaxselMotel-1.4.1-windows.zip",
-    "winSha": "492e49af91c4ad4eedab8cc990586d3f2106f725a090517ed0cb528cca3d484f"
+    "ver": "1.5.0",
+    "notas": "El sistema ya se puede activar con correo y contraseña (una sola cuenta para el sistema y la nube). Las licencias de clave siguen funcionando igual.",
+    "win": "MaxselMotel-1.5.0-windows.zip",
+    "winSha": "c95cb4dd7f62a1b1a15f4e21c3107ae36558dcc34c7f6f4b9b7106ccbbe74773"
   },
   "carwash": {
     "ver": "1.7.2",
