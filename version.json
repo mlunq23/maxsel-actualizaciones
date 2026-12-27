@@ -52,19 +52,19 @@
     "notas": "Reportes con hora exacta y milisegundos; aviso de \"ya comió\" con segundos."
   },
   "foodpos": {
-    "ver": "1.0",
-    "notas": "Primera version de Baja FoodPOS by Maxsel: punto de venta para restaurantes y cafeterias",
-    "apk": "BajaFoodPOS-1.0.apk",
-    "apkSha": "1f9def476378a9a9aa37e1141621ffa0f78be1da4c9aaaaf053e7cec857322eb",
-    "win": "BajaFoodPOS-1.0-windows.zip",
-    "winSha": "998ab3d9aff983b38a018ead3faa1477084afc258dc9186fae44e3941f85baaa"
+    "ver": "1.1",
+    "notas": "Reporte nuevo: Productos vendidos por turno, con cantidad y ventas de cada turno. Al tocar un turno en Cortes de caja se despliegan sus productos vendidos",
+    "apk": "BajaFoodPOS-1.1.apk",
+    "apkSha": "f4b02442c22e8b638e25bff5c53251d798a9c582af307dda3523ffc81fbb8934",
+    "win": "BajaFoodPOS-1.1-windows.zip",
+    "winSha": "d1ae62b732521e39080e9b11d665d3ad1f03bc3dae16f23250be2ab61dfe57c0"
   },
   "foodposnube": {
-    "ver": "1.0",
-    "notas": "Primera version de Baja FoodPOS by Maxsel: punto de venta para restaurantes y cafeterias",
-    "apk": "BajaFoodPOS-Nube-1.0.apk",
-    "apkSha": "1b3722d9abdfc7e9d93a3a26d85ead2bcfaf4b86443410c77096995fff9ce13a",
-    "win": "BajaFoodPOS-Nube-1.0-windows.zip",
-    "winSha": "a35e6aef8c11031c8e461ad9908b7ff5e50e26ae459ee31ce04735c46fda388f"
+    "ver": "1.1",
+    "notas": "Reporte nuevo: Productos vendidos por turno, con cantidad y ventas de cada turno. Al tocar un turno en Cortes de caja se despliegan sus productos vendidos",
+    "apk": "BajaFoodPOS-Nube-1.1.apk",
+    "apkSha": "0936e5b251606852ae1f7b6fda41ea334abfa9ae673c673136af0c89633b73ca",
+    "win": "BajaFoodPOS-Nube-1.1-windows.zip",
+    "winSha": "0d931378f2516e97e0324535202d329cbb2ed0b1a40d6b65894377a7da8163cd"
   }
 }
