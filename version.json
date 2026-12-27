@@ -1,19 +1,19 @@
 {
   "pos": {
-    "ver": "1.65",
-    "notas": "Nuevo giro Servicios (barberia, estetica, taller, lavanderia): cobro por servicio, sin mesas ni cocina\nEn los giros Tienda, Abarrotes y Servicios ya no aparece nada de restaurante: ni en Ajustes, ni en estilos, ni en reportes\nLas funciones de restaurante quedan solo para los giros Restaurante y Cafeteria",
-    "apk": "MaxselPOS-1.65.apk",
-    "apkSha": "ba068aad8c4630a3c9a9900d56b1d7fe906eaace4333d289051b89e24ebe3629",
-    "win": "MaxselPOS-1.65-windows.zip",
-    "winSha": "0429d2964e1913079e4161f79c121151a7a7ef0d3f6f64ddc098fb023f6f729f"
+    "ver": "1.66",
+    "notas": "Reporte nuevo: Productos vendidos por turno (Reportes, grupo Productos). Muestra lo que se vendio en cada turno de caja con cantidad, ventas y porcentaje, ya descontando reembolsos\nAl tocar un turno en Cortes de caja se despliegan sus productos vendidos. El reporte se imprime en ticket u hoja carta, baja a Excel y se ve desde el telefono del dueno\nEn giros de tienda, abarrotes y servicios ya no aparece nada de restaurante: nota para cocina, corte por mesero, reporte por tipo de servicio ni columnas de mesa y mesero",
+    "apk": "MaxselPOS-1.66.apk",
+    "apkSha": "33af5abdf14ea9240a13dbb6918d9a2405dd3149b76bf22fc9a691989e0932b5",
+    "win": "MaxselPOS-1.66-windows.zip",
+    "winSha": "4eca8f7d9af42f577a687d6bad2eacec6f2f22838a714a0a0674a327673f707c"
   },
   "nube": {
-    "ver": "1.56",
-    "notas": "Nuevo giro Servicios (barberia, estetica, taller, lavanderia): cobro por servicio, sin mesas ni cocina\nEn los giros Tienda, Abarrotes y Servicios ya no aparece nada de restaurante: ni en Ajustes, ni en estilos, ni en reportes\nLas funciones de restaurante quedan solo para los giros Restaurante y Cafeteria",
-    "apk": "MaxselPOS-Nube-1.56.apk",
-    "apkSha": "b4c249a6f859dff678f07515c7b2f4c2ed46bc8a64ded31f3f3839162c5156c5",
-    "win": "MaxselPOS-Nube-1.56-windows.zip",
-    "winSha": "0ef2f375a6e8f34fb01b6002373e923edb7a506919b5c645efb1c331e2a8897b"
+    "ver": "1.57",
+    "notas": "Reporte nuevo: Productos vendidos por turno (Reportes, grupo Productos). Muestra lo que se vendio en cada turno de caja con cantidad, ventas y porcentaje, ya descontando reembolsos\nAl tocar un turno en Cortes de caja se despliegan sus productos vendidos. El reporte se imprime en ticket u hoja carta, baja a Excel y se ve desde el telefono del dueno\nEn giros de tienda, abarrotes y servicios ya no aparece nada de restaurante: nota para cocina, corte por mesero, reporte por tipo de servicio ni columnas de mesa y mesero",
+    "apk": "MaxselPOS-Nube-1.57.apk",
+    "apkSha": "99bb0bac1167e0df651c6117068bb7823c7a1ea293a2d2e45d834319e587eb52",
+    "win": "MaxselPOS-Nube-1.57-windows.zip",
+    "winSha": "8e6e7ff9639f3d7fb5af96fd44c6ef81b8d8807d134aece8534a0d947aa99fba"
   },
   "hotel": {
     "ver": "1.52",
