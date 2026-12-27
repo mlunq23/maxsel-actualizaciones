@@ -1,11 +1,11 @@
 {
-  "exe": "https://raw.githubusercontent.com/mlunq23/maxsel-actualizaciones/main/maxsel-yi/MaxselYI-4.44.exe",
-  "fecha": "2026-12-12",
-  "firma": "92dfa54da95f48f24c069c8fb617177fe9ac6785bf1171a1e9359518291d07aeb16bfecfc38806a51cb4f4458e7e2e05f8121c0b05887e9776464220df731b0d",
+  "exe": "https://raw.githubusercontent.com/mlunq23/maxsel-actualizaciones/main/maxsel-yi/MaxselYI-4.45.exe",
+  "fecha": "2026-12-27",
+  "firma": "3436f1b03c6be5ea6be355e5a4d61c187d4a255d7a8e411a7f8eb42e6a97d62232967aea7d03334ebb73e89a4dc79ce0eca1201b33104a831e815fec0d81140f",
   "notas": [
-    "Etiquetas iguales con o sin precio e impresión directa; ventas a domicilio en la caja con aviso cada 5 minutos y repartidor escrito a mano; salvaguarda por cajero; reporte de retiros de efectivo y pendientes por cobrar; ya no se abre con la sesión de otro usuario"
+    "Solo el administrador (o quien tenga el permiso) puede cancelar ventas a domicilio; incluye todo lo de la 4.44"
   ],
-  "sha256": "83c24a6033b02839ccbef20468b4dfb8492d28c6f7a6ca308dc87de710dca2d7",
-  "tamano": 14238208,
-  "version": "4.44"
+  "sha256": "8fd0f943ec848626af4aefad78124c50a81a351b5baab8d3d42dcf3e07e50965",
+  "tamano": 14243840,
+  "version": "4.45"
 }
