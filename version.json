@@ -1,19 +1,19 @@
 {
   "pos": {
-    "ver": "1.66",
-    "notas": "Reporte nuevo: Productos vendidos por turno (Reportes, grupo Productos). Muestra lo que se vendio en cada turno de caja con cantidad, ventas y porcentaje, ya descontando reembolsos\nAl tocar un turno en Cortes de caja se despliegan sus productos vendidos. El reporte se imprime en ticket u hoja carta, baja a Excel y se ve desde el telefono del dueno\nEn giros de tienda, abarrotes y servicios ya no aparece nada de restaurante: nota para cocina, corte por mesero, reporte por tipo de servicio ni columnas de mesa y mesero",
-    "apk": "MaxselPOS-1.66.apk",
-    "apkSha": "33af5abdf14ea9240a13dbb6918d9a2405dd3149b76bf22fc9a691989e0932b5",
-    "win": "MaxselPOS-1.66-windows.zip",
-    "winSha": "4eca8f7d9af42f577a687d6bad2eacec6f2f22838a714a0a0674a327673f707c"
+    "ver": "1.67",
+    "notas": "Nueva salvaguarda de caja: en Turno de caja se saca dinero del cajon para guardarlo en lugar seguro, con comprobante de quien entrega y quien recibe\nEl corte muestra aparte lo salvaguardado y lo que debe quedar en el cajon, y el dueno lo ve desde su telefono",
+    "apk": "MaxselPOS-1.67.apk",
+    "apkSha": "4fd20b7a3665ea6b2ea260769027112736b48d5c1cc78439b10f4949430bba8c",
+    "win": "MaxselPOS-1.67-windows.zip",
+    "winSha": "16dd73b008dc4669bacd0c1fa8bfc986d6f59cd6bc9c5f91c5a91fbdadc8e6f9"
   },
   "nube": {
-    "ver": "1.57",
-    "notas": "Reporte nuevo: Productos vendidos por turno (Reportes, grupo Productos). Muestra lo que se vendio en cada turno de caja con cantidad, ventas y porcentaje, ya descontando reembolsos\nAl tocar un turno en Cortes de caja se despliegan sus productos vendidos. El reporte se imprime en ticket u hoja carta, baja a Excel y se ve desde el telefono del dueno\nEn giros de tienda, abarrotes y servicios ya no aparece nada de restaurante: nota para cocina, corte por mesero, reporte por tipo de servicio ni columnas de mesa y mesero",
-    "apk": "MaxselPOS-Nube-1.57.apk",
-    "apkSha": "99bb0bac1167e0df651c6117068bb7823c7a1ea293a2d2e45d834319e587eb52",
-    "win": "MaxselPOS-Nube-1.57-windows.zip",
-    "winSha": "8e6e7ff9639f3d7fb5af96fd44c6ef81b8d8807d134aece8534a0d947aa99fba"
+    "ver": "1.58",
+    "notas": "Nueva salvaguarda de caja: en Turno de caja se saca dinero del cajon para guardarlo en lugar seguro, con comprobante de quien entrega y quien recibe\nEl corte muestra aparte lo salvaguardado y lo que debe quedar en el cajon, y el dueno lo ve desde su telefono",
+    "apk": "MaxselPOS-Nube-1.58.apk",
+    "apkSha": "9abbebb30df3cd19e11de3dc2ed9f8c97ae7d45633b4c5f7e48307ef19b5d0e7",
+    "win": "MaxselPOS-Nube-1.58-windows.zip",
+    "winSha": "66cfb887409a1c7ac3d84fd57db68d2a3c499cb49a894fc8553cd84793ec0a2f"
   },
   "hotel": {
     "ver": "1.52",
