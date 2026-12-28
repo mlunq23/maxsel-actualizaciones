@@ -22,10 +22,10 @@
     "winSha": "11f57a344b15da69e28e6d7a3a8132b1a4abfa9bb084eb30a055f218ff79db8d"
   },
   "motel": {
-    "ver": "1.5.1",
-    "notas": "Lector de huellas DigitalPersona U.are.U 4500 para la asistencia (solo requiere instalar el controlador del lector). Activación con correo y contraseña.",
-    "win": "MaxselMotel-1.5.1-windows.zip",
-    "winSha": "b1686290973bd1bc6a82fb44eaa41dccd918657c86f18784586c6c6d592ccea3"
+    "ver": "1.5.2",
+    "notas": "Mejoras de marca y lector de huellas DigitalPersona para la asistencia. Activación con correo y contraseña.",
+    "win": "MaxselMotel-1.5.2-windows.zip",
+    "winSha": "bbbd259c9028f82081d75e2a310a684c5dea29574ffa74452dbe33c6c0de2d04"
   },
   "carwash": {
     "ver": "1.7.2",
