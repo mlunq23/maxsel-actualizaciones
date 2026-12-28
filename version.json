@@ -1,19 +1,19 @@
 {
   "pos": {
-    "ver": "1.67",
-    "notas": "Nueva salvaguarda de caja: en Turno de caja se saca dinero del cajon para guardarlo en lugar seguro, con comprobante de quien entrega y quien recibe\nEl corte muestra aparte lo salvaguardado y lo que debe quedar en el cajon, y el dueno lo ve desde su telefono",
-    "apk": "MaxselPOS-1.67.apk",
-    "apkSha": "4fd20b7a3665ea6b2ea260769027112736b48d5c1cc78439b10f4949430bba8c",
-    "win": "MaxselPOS-1.67-windows.zip",
-    "winSha": "16dd73b008dc4669bacd0c1fa8bfc986d6f59cd6bc9c5f91c5a91fbdadc8e6f9"
+    "ver": "1.68",
+    "notas": "Corregido en tablets con Android 15 (Samsung nuevas): la app ya no se encima con la barra de arriba ni con la de abajo\nLimite de efectivo en caja: en Ajustes, Seguridad, el administrador fija el limite y cuanto retirar. Al llegar al limite, despues de cobrar la caja pide hacer la salvaguarda por ese monto\nSalvaguarda de caja en Turno de caja, con comprobante de quien entrega y quien recibe; el corte muestra aparte lo salvaguardado",
+    "apk": "MaxselPOS-1.68.apk",
+    "apkSha": "7b4170dbc637773c41e5344e92a32428dab692ba57de1eea67ecb0f99df8a4d4",
+    "win": "MaxselPOS-1.68-windows.zip",
+    "winSha": "a0f2122e3bb3b95e2ea1e15e9e75fd97f4e3d3f6299f2642245d083f4d5e5279"
   },
   "nube": {
-    "ver": "1.58",
-    "notas": "Nueva salvaguarda de caja: en Turno de caja se saca dinero del cajon para guardarlo en lugar seguro, con comprobante de quien entrega y quien recibe\nEl corte muestra aparte lo salvaguardado y lo que debe quedar en el cajon, y el dueno lo ve desde su telefono",
-    "apk": "MaxselPOS-Nube-1.58.apk",
-    "apkSha": "9abbebb30df3cd19e11de3dc2ed9f8c97ae7d45633b4c5f7e48307ef19b5d0e7",
-    "win": "MaxselPOS-Nube-1.58-windows.zip",
-    "winSha": "66cfb887409a1c7ac3d84fd57db68d2a3c499cb49a894fc8553cd84793ec0a2f"
+    "ver": "1.59",
+    "notas": "Corregido en tablets con Android 15 (Samsung nuevas): la app ya no se encima con la barra de arriba ni con la de abajo\nLimite de efectivo en caja: en Ajustes, Seguridad, el administrador fija el limite y cuanto retirar. Al llegar al limite, despues de cobrar la caja pide hacer la salvaguarda por ese monto\nSalvaguarda de caja en Turno de caja, con comprobante de quien entrega y quien recibe; el corte muestra aparte lo salvaguardado",
+    "apk": "MaxselPOS-Nube-1.59.apk",
+    "apkSha": "a1421af77251b2877897c9bc36de5757f5ada084c9330307446c53b0794f7046",
+    "win": "MaxselPOS-Nube-1.59-windows.zip",
+    "winSha": "463eaa8d830327f6549ef9190fc651185a0f4b2e7048e843d77208bab205e0da"
   },
   "hotel": {
     "ver": "1.52",
