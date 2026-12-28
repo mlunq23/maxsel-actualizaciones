@@ -52,19 +52,19 @@
     "notas": "Reportes con hora exacta y milisegundos; aviso de \"ya comió\" con segundos."
   },
   "foodpos": {
-    "ver": "1.2",
-    "notas": "Nueva salvaguarda de caja: en Turno de caja se saca dinero del cajon para guardarlo en lugar seguro, con comprobante de quien entrega y quien recibe. El corte muestra aparte lo salvaguardado",
-    "apk": "BajaFoodPOS-1.2.apk",
-    "apkSha": "3cb50f3ab4725d534d18b352c416eede3ac31a8c8502ff0ee0e7602e6fe3ae44",
-    "win": "BajaFoodPOS-1.2-windows.zip",
-    "winSha": "a9fe75c4e4192de5436d003e10663a0ca3efb9ac2fa6b27ccd8699cd4ebde137"
+    "ver": "1.3",
+    "notas": "Limite de efectivo en caja: el administrador fija el limite y cuanto retirar; al llegar, la caja pide hacer la salvaguarda. Salvaguarda de caja con comprobante y aparte en el corte",
+    "apk": "BajaFoodPOS-1.3.apk",
+    "apkSha": "6b7d8a51a899a2b71a9c65f3ffad52844229d7bcbf6a7c1fee673a0f66b14b33",
+    "win": "BajaFoodPOS-1.3-windows.zip",
+    "winSha": "a0ea591548f0f8f25ebff538911b2cb6e3203273814b0ce9dcf9ee975ad595d1"
   },
   "foodposnube": {
-    "ver": "1.2",
-    "notas": "Nueva salvaguarda de caja: en Turno de caja se saca dinero del cajon para guardarlo en lugar seguro, con comprobante de quien entrega y quien recibe. El corte muestra aparte lo salvaguardado",
-    "apk": "BajaFoodPOS-Nube-1.2.apk",
-    "apkSha": "f4ae9b8a3a5f113dc4e2063f34e79bf73feff7cc4dd6cb1f4dcb135e5ae786d9",
-    "win": "BajaFoodPOS-Nube-1.2-windows.zip",
-    "winSha": "e947c540b6363cb005467c9158fe418971b400acfb9fd33589ffefc9e6fe7a3a"
+    "ver": "1.3",
+    "notas": "Limite de efectivo en caja: el administrador fija el limite y cuanto retirar; al llegar, la caja pide hacer la salvaguarda. Salvaguarda de caja con comprobante y aparte en el corte",
+    "apk": "BajaFoodPOS-Nube-1.3.apk",
+    "apkSha": "40d9879dac2e9988bd1ac23ebc6385cdd7b020fd818c7ef43a17d08bf9b60bbc",
+    "win": "BajaFoodPOS-Nube-1.3-windows.zip",
+    "winSha": "3402d169136c034fd105b34a808b1f96743c4c797e8c6fccecba789c5c704162"
   }
 }
