@@ -52,19 +52,19 @@
     "notas": "Reportes con hora exacta y milisegundos; aviso de \"ya comió\" con segundos."
   },
   "foodpos": {
-    "ver": "1.1",
-    "notas": "Reporte nuevo: Productos vendidos por turno, con cantidad y ventas de cada turno. Al tocar un turno en Cortes de caja se despliegan sus productos vendidos",
-    "apk": "BajaFoodPOS-1.1.apk",
-    "apkSha": "f4b02442c22e8b638e25bff5c53251d798a9c582af307dda3523ffc81fbb8934",
-    "win": "BajaFoodPOS-1.1-windows.zip",
-    "winSha": "d1ae62b732521e39080e9b11d665d3ad1f03bc3dae16f23250be2ab61dfe57c0"
+    "ver": "1.2",
+    "notas": "Nueva salvaguarda de caja: en Turno de caja se saca dinero del cajon para guardarlo en lugar seguro, con comprobante de quien entrega y quien recibe. El corte muestra aparte lo salvaguardado",
+    "apk": "BajaFoodPOS-1.2.apk",
+    "apkSha": "3cb50f3ab4725d534d18b352c416eede3ac31a8c8502ff0ee0e7602e6fe3ae44",
+    "win": "BajaFoodPOS-1.2-windows.zip",
+    "winSha": "a9fe75c4e4192de5436d003e10663a0ca3efb9ac2fa6b27ccd8699cd4ebde137"
   },
   "foodposnube": {
-    "ver": "1.1",
-    "notas": "Reporte nuevo: Productos vendidos por turno, con cantidad y ventas de cada turno. Al tocar un turno en Cortes de caja se despliegan sus productos vendidos",
-    "apk": "BajaFoodPOS-Nube-1.1.apk",
-    "apkSha": "0936e5b251606852ae1f7b6fda41ea334abfa9ae673c673136af0c89633b73ca",
-    "win": "BajaFoodPOS-Nube-1.1-windows.zip",
-    "winSha": "0d931378f2516e97e0324535202d329cbb2ed0b1a40d6b65894377a7da8163cd"
+    "ver": "1.2",
+    "notas": "Nueva salvaguarda de caja: en Turno de caja se saca dinero del cajon para guardarlo en lugar seguro, con comprobante de quien entrega y quien recibe. El corte muestra aparte lo salvaguardado",
+    "apk": "BajaFoodPOS-Nube-1.2.apk",
+    "apkSha": "f4ae9b8a3a5f113dc4e2063f34e79bf73feff7cc4dd6cb1f4dcb135e5ae786d9",
+    "win": "BajaFoodPOS-Nube-1.2-windows.zip",
+    "winSha": "e947c540b6363cb005467c9158fe418971b400acfb9fd33589ffefc9e6fe7a3a"
   }
 }
