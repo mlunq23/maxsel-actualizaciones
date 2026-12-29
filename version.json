@@ -22,10 +22,10 @@
     "winSha": "8a8500c47dd4d91c9d869eade2e541f0d1bbfd74bbf3fb9744beff69552d381b"
   },
   "motel": {
-    "ver": "1.5.5",
-    "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
-    "win": "MaxselMotel-1.5.5-windows.zip",
-    "winSha": "649c38de2d3685004f19d35bf27d5aa6c3ede60d7fff01c2cea878e0429dfde8"
+    "ver": "1.5.6",
+    "notas": "Ya se pueden eliminar usuarios, usuarios de mantenimiento, empleados y personal de limpieza. Su historial se conserva.",
+    "win": "MaxselMotel-1.5.6-windows.zip",
+    "winSha": "8ffb37eb794d3b43557a208b641a738f79a4154ef8f61296e4ac8492fe9364f6"
   },
   "carwash": {
     "ver": "1.7.3",
