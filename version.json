@@ -40,10 +40,10 @@
   "winSha": "e49b28cd15b51d78141426619c67675e6eb2a03f8de8b3f8115ee8ad359d4d71"
  },
  "gym": {
-  "ver": "1.19.0",
+  "ver": "1.19.1",
   "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
-  "win": "MaxselGimnasios-1.19.0-windows.zip",
-  "winSha": "9d7cfa1d5d68d80951cd99b819f2e64d91d05283cd0bae1de09eb51e57262113"
+  "win": "MaxselGimnasios-1.19.1-windows.zip",
+  "winSha": "e62f0012f25bd705a91dbc087347cd04643df86a0729d94fa1976d5aef244f0f"
  },
  "comedor": {
   "ver": "4.14.1",
