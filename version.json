@@ -37,7 +37,7 @@
   "ver": "2.7.4",
   "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
   "win": "MaxselParking-2.7.4-windows.zip",
-  "winSha": "a8785cb4e7d25ae503fec78cc74e8e3d159d7c0e6a810ead9ea5df0fe30c310c"
+  "winSha": "f77d4713d4415b6df859d72aa549418c7b7fe8c930cf2cd4c97c60818c490f53"
  },
  "gym": {
   "ver": "1.19.1",
