@@ -25,7 +25,7 @@
     "ver": "1.5.6",
     "notas": "Ya se pueden eliminar usuarios, usuarios de mantenimiento, empleados y personal de limpieza. Su historial se conserva.",
     "win": "MaxselMotel-1.5.6-windows.zip",
-    "winSha": "8ffb37eb794d3b43557a208b641a738f79a4154ef8f61296e4ac8492fe9364f6"
+    "winSha": "aae1a628d8fe755150ea2367a3eb41739eb2838bcb65e23b0f975e9643d54e67"
   },
   "carwash": {
     "ver": "1.7.3",
