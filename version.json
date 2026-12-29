@@ -40,10 +40,10 @@
   "winSha": "e49b28cd15b51d78141426619c67675e6eb2a03f8de8b3f8115ee8ad359d4d71"
  },
  "gym": {
-  "ver": "1.18.1",
-  "notas": "Corte por cajero más limpio en el celular: totales grandes arriba y listas plegables. Reporte de ingresos y egresos por día y turno en Excel y PDF.",
-  "win": "MaxselGimnasios-1.18.1-windows.zip",
-  "winSha": "22bed2948c6e3db37a6e2e02d0db799d8226b1d24e91001bcb467b874bed8c83"
+  "ver": "1.19.0",
+  "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
+  "win": "MaxselGimnasios-1.19.0-windows.zip",
+  "winSha": "9d7cfa1d5d68d80951cd99b819f2e64d91d05283cd0bae1de09eb51e57262113"
  },
  "comedor": {
   "ver": "4.14.1",
