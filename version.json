@@ -1,19 +1,19 @@
 {
   "pos": {
-    "ver": "1.74",
-    "notas": "Perfiles: permiso aparte para la Salvaguarda de caja (quien lo tenga la hace o la autoriza con su PIN)\nCierre de turno con denominaciones (opcional) y forma de pago Transferencia",
-    "apk": "MaxselPOS-1.74.apk",
-    "apkSha": "aca153b8402e66971fec82da143acff02d9ca7e9b851a8637dc71d4162b05739",
-    "win": "MaxselPOS-1.74-windows.zip",
-    "winSha": "91bead66daa134315e2fd5c9a80ad6726bc2292b708473d095ac6a862d7e88f2"
+    "ver": "1.75",
+    "notas": "Cortes de caja (tambien desde la nube): muestra las denominaciones que conto el cajero cuando esa opcion esta activada\nPermiso aparte para Salvaguarda de caja en perfiles",
+    "apk": "MaxselPOS-1.75.apk",
+    "apkSha": "2d712d3bee4a7763a74b56a3d77210aef2337d67ebc9919603b5745ba060ccd4",
+    "win": "MaxselPOS-1.75-windows.zip",
+    "winSha": "83a5fa09f972e77ca3b88d842ad12a83f240a3474928b66f341293c1fa84a8ca"
   },
   "nube": {
-    "ver": "1.65",
-    "notas": "Perfiles: permiso aparte para la Salvaguarda de caja (quien lo tenga la hace o la autoriza con su PIN)\nCierre de turno con denominaciones (opcional) y forma de pago Transferencia",
-    "apk": "MaxselPOS-Nube-1.65.apk",
-    "apkSha": "9845ba42b03927d7b1ef66672e288359f570372aa6e83b1431d810d52164ea6e",
-    "win": "MaxselPOS-Nube-1.65-windows.zip",
-    "winSha": "293289bca283eb0003efd4a24037dd8acbbd6d904b0d5a6f64b5154fd23e7e7e"
+    "ver": "1.66",
+    "notas": "Cortes de caja (tambien desde la nube): muestra las denominaciones que conto el cajero cuando esa opcion esta activada\nPermiso aparte para Salvaguarda de caja en perfiles",
+    "apk": "MaxselPOS-Nube-1.66.apk",
+    "apkSha": "9b427d84cde39f38a83574b75b8c015ce97a68f75aef41081f18a13d636a249b",
+    "win": "MaxselPOS-Nube-1.66-windows.zip",
+    "winSha": "a946b01a9ffbc6534fd89f4e4a7d7b998ae1a23601ffcbe5a0a897d104cd8546"
   },
   "hotel": {
     "ver": "1.52",
