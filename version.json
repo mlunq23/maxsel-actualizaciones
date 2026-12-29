@@ -1,19 +1,19 @@
 {
   "pos": {
-    "ver": "1.71",
-    "notas": "Cajeros: ya no ven la pantalla de Recibos ni pueden reimprimir o reenviar tickets anteriores; reimprimir pide el PIN de gerente o administrador (se puede cambiar en Ajustes, Perfiles)",
-    "apk": "MaxselPOS-1.71.apk",
-    "apkSha": "a986d67c421e881fa218f1f93e458035ef1b8d47d23246bbcb8fb0a04ac35631",
-    "win": "MaxselPOS-1.71-windows.zip",
-    "winSha": "74794f35c1fa0819020278e9af20447f6f0d4a2ed1470cd7ef820b2129281258"
+    "ver": "1.72",
+    "notas": "Nueva forma de pago: Transferencia (se puede apagar en Ajustes, Seguridad, Formas de pago). Sale en el corte y en reportes\nCajeros: ya no ven Recibos ni reimprimen tickets sin PIN de gerente",
+    "apk": "MaxselPOS-1.72.apk",
+    "apkSha": "fc0c9588f856e4e76e0b2bd36ffb2c2309fd2e88830137b4de69b8b219b36834",
+    "win": "MaxselPOS-1.72-windows.zip",
+    "winSha": "bbe8ad802c8bf1f5f1314bcba165b58c096182b8fb9caa0ae5ad73fa731ff3a8"
   },
   "nube": {
-    "ver": "1.62",
-    "notas": "Cajeros: ya no ven la pantalla de Recibos ni pueden reimprimir o reenviar tickets anteriores; reimprimir pide el PIN de gerente o administrador (se puede cambiar en Ajustes, Perfiles)",
-    "apk": "MaxselPOS-Nube-1.62.apk",
-    "apkSha": "1dedefc7c1837a37e113904d956dd4f2240ef67fe04d405b86c35bcbe98fc97b",
-    "win": "MaxselPOS-Nube-1.62-windows.zip",
-    "winSha": "3aea37794e9a6b7bc141005ecd3f2a48d19edbaae8a542ee8d290d9c4923f11e"
+    "ver": "1.63",
+    "notas": "Nueva forma de pago: Transferencia (se puede apagar en Ajustes, Seguridad, Formas de pago). Sale en el corte y en reportes\nCajeros: ya no ven Recibos ni reimprimen tickets sin PIN de gerente",
+    "apk": "MaxselPOS-Nube-1.63.apk",
+    "apkSha": "1d51521c16cc75db596c6fa34a2fa749a35f5bcaf39fc9663203a3f6d7e2b140",
+    "win": "MaxselPOS-Nube-1.63-windows.zip",
+    "winSha": "e3f1b22d350694f3a09e3cafd6379eed150d1a002c08c9c04c78649c262aa66d"
   },
   "hotel": {
     "ver": "1.52",
