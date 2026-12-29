@@ -1,19 +1,19 @@
 {
   "pos": {
-    "ver": "1.68",
-    "notas": "Corregido en tablets con Android 15 (Samsung nuevas): la app ya no se encima con la barra de arriba ni con la de abajo\nLimite de efectivo en caja: en Ajustes, Seguridad, el administrador fija el limite y cuanto retirar. Al llegar al limite, despues de cobrar la caja pide hacer la salvaguarda por ese monto\nSalvaguarda de caja en Turno de caja, con comprobante de quien entrega y quien recibe; el corte muestra aparte lo salvaguardado",
-    "apk": "MaxselPOS-1.68.apk",
-    "apkSha": "7b4170dbc637773c41e5344e92a32428dab692ba57de1eea67ecb0f99df8a4d4",
-    "win": "MaxselPOS-1.68-windows.zip",
-    "winSha": "a0f2122e3bb3b95e2ea1e15e9e75fd97f4e3d3f6299f2642245d083f4d5e5279"
+    "ver": "1.70",
+    "notas": "Cierre de turno: ya no pide el total de tarjeta; solo el efectivo contado (dolares en blanco cuentan como 0)\nFormas de pago: en Ajustes, Seguridad, se puede apagar Tarjeta o Dolares para que no aparezcan al cobrar",
+    "apk": "MaxselPOS-1.70.apk",
+    "apkSha": "3a7583135c9a7fa3ea597d09625d015fde3f66e6aa059221530c0f3b8701caee",
+    "win": "MaxselPOS-1.70-windows.zip",
+    "winSha": "65f7b234a2b8eed37405ba5a782683b163f59daffbd0584fcad55ecb3320c6e7"
   },
   "nube": {
-    "ver": "1.59",
-    "notas": "Corregido en tablets con Android 15 (Samsung nuevas): la app ya no se encima con la barra de arriba ni con la de abajo\nLimite de efectivo en caja: en Ajustes, Seguridad, el administrador fija el limite y cuanto retirar. Al llegar al limite, despues de cobrar la caja pide hacer la salvaguarda por ese monto\nSalvaguarda de caja en Turno de caja, con comprobante de quien entrega y quien recibe; el corte muestra aparte lo salvaguardado",
-    "apk": "MaxselPOS-Nube-1.59.apk",
-    "apkSha": "a1421af77251b2877897c9bc36de5757f5ada084c9330307446c53b0794f7046",
-    "win": "MaxselPOS-Nube-1.59-windows.zip",
-    "winSha": "463eaa8d830327f6549ef9190fc651185a0f4b2e7048e843d77208bab205e0da"
+    "ver": "1.61",
+    "notas": "Cierre de turno: ya no pide el total de tarjeta; solo el efectivo contado (dolares en blanco cuentan como 0)\nFormas de pago: en Ajustes, Seguridad, se puede apagar Tarjeta o Dolares para que no aparezcan al cobrar",
+    "apk": "MaxselPOS-Nube-1.61.apk",
+    "apkSha": "4bcaf7227982b81384a54d98dcbc42cf8a09bbe8978fdb49fc8072c2caf44ba8",
+    "win": "MaxselPOS-Nube-1.61-windows.zip",
+    "winSha": "65bcd81fb6e668ae122c625694a1034177253462ec0d1b8efde78ec4659e27e0"
   },
   "hotel": {
     "ver": "1.52",
