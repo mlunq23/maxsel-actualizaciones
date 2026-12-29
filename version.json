@@ -52,19 +52,19 @@
     "notas": "Reportes con hora exacta y milisegundos; aviso de \"ya comió\" con segundos."
   },
   "foodpos": {
-    "ver": "1.3",
-    "notas": "Limite de efectivo en caja: el administrador fija el limite y cuanto retirar; al llegar, la caja pide hacer la salvaguarda. Salvaguarda de caja con comprobante y aparte en el corte",
-    "apk": "BajaFoodPOS-1.3.apk",
-    "apkSha": "6b7d8a51a899a2b71a9c65f3ffad52844229d7bcbf6a7c1fee673a0f66b14b33",
-    "win": "BajaFoodPOS-1.3-windows.zip",
-    "winSha": "a0ea591548f0f8f25ebff538911b2cb6e3203273814b0ce9dcf9ee975ad595d1"
+    "ver": "1.5",
+    "notas": "Cajeros sin pantalla de Recibos ni reimpresion de tickets sin PIN de gerente. Cierre de turno sin pedir total de tarjeta. Formas de pago: se puede apagar Tarjeta o Dolares. Limite de efectivo en caja con salvaguarda y pantalla corregida en Android 15",
+    "apk": "BajaFoodPOS-1.5.apk",
+    "apkSha": "a2fabe9638032993713c337b0c04f9f2c77550c57627567686cefee699d2806f",
+    "win": "BajaFoodPOS-1.5-windows.zip",
+    "winSha": "eb8009bd8668b97f2ae7e6afa2cedb2ebaca0df44e457df8a3f3b23b1531918d"
   },
   "foodposnube": {
-    "ver": "1.3",
-    "notas": "Limite de efectivo en caja: el administrador fija el limite y cuanto retirar; al llegar, la caja pide hacer la salvaguarda. Salvaguarda de caja con comprobante y aparte en el corte",
-    "apk": "BajaFoodPOS-Nube-1.3.apk",
-    "apkSha": "40d9879dac2e9988bd1ac23ebc6385cdd7b020fd818c7ef43a17d08bf9b60bbc",
-    "win": "BajaFoodPOS-Nube-1.3-windows.zip",
-    "winSha": "3402d169136c034fd105b34a808b1f96743c4c797e8c6fccecba789c5c704162"
+    "ver": "1.5",
+    "notas": "Cajeros sin pantalla de Recibos ni reimpresion de tickets sin PIN de gerente. Cierre de turno sin pedir total de tarjeta. Formas de pago: se puede apagar Tarjeta o Dolares. Limite de efectivo en caja con salvaguarda y pantalla corregida en Android 15",
+    "apk": "BajaFoodPOS-Nube-1.5.apk",
+    "apkSha": "3038755a3634e08b1c0665cc8ba0ae14a1771249b8cc9ce32a7414e8c05675c4",
+    "win": "BajaFoodPOS-Nube-1.5-windows.zip",
+    "winSha": "2871d718f0a68dead99110900323f2439c409651cdc7fcdc79b3ff7d536be8b0"
   }
 }
