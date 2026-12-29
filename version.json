@@ -16,10 +16,10 @@
   "winSha": "c410a9f095eb61be0f55e1fbbb1d4af67ec7626dec0581c38e687102ee358853"
  },
  "hotel": {
-  "ver": "1.52",
-  "notas": "Recuadro \"Por vencer\" en Habitaciones con la lista de rentas que vencen pronto, y actualizar el sistema desde fuera del hotel (Tailscale).",
-  "win": "MaxselHotel-1.52-windows.zip",
-  "winSha": "11f57a344b15da69e28e6d7a3a8132b1a4abfa9bb084eb30a055f218ff79db8d"
+  "ver": "1.53",
+  "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
+  "win": "MaxselHotel-1.53-windows.zip",
+  "winSha": "88e935ff67e59b84c20ce187c4add1c113aa3c73cf68f80f127e048e849b48da"
  },
  "motel": {
   "ver": "1.5.4",
