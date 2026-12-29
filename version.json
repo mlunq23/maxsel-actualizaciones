@@ -46,10 +46,10 @@
   "winSha": "e62f0012f25bd705a91dbc087347cd04643df86a0729d94fa1976d5aef244f0f"
  },
  "comedor": {
-  "ver": "4.14.1",
-  "win": "MaxselComedores-4.14.1-windows.zip",
-  "winSha": "6fa053307f0bd3ee23e04056ebc53e6bb322bd22eacea4a75608c1367a0800c8",
-  "notas": "Reportes con hora exacta y milisegundos; aviso de \"ya comió\" con segundos."
+  "ver": "4.15.0",
+  "win": "MaxselComedores-4.15.0-windows.zip",
+  "winSha": "b1b8ecee142f7ca8f24e6ad3bb3668b8c7a85fac811e117e3f0bef7be0920478",
+  "notas": "Salvaguarda de caja: al llegar al tope de efectivo el sistema pide el retiro con el PIN del administrador antes de seguir cobrando; el retiro sale en el corte."
  },
  "foodpos": {
   "ver": "2.0",
