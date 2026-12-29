@@ -34,10 +34,10 @@
   "winSha": "da5b0d2d63eced75ff2221e8804a52df12e71fd06b097636215d067836e07cc7"
  },
  "parking": {
-  "ver": "2.7.3",
-  "notas": "Gastos solo por licencia, datos de Maxsel siempre en el ticket, cierre de turno con casillas en blanco = 0, sin fondo en dólares",
-  "win": "MaxselParking-2.7.3-windows.zip",
-  "winSha": "e49b28cd15b51d78141426619c67675e6eb2a03f8de8b3f8115ee8ad359d4d71"
+  "ver": "2.7.4",
+  "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
+  "win": "MaxselParking-2.7.4-windows.zip",
+  "winSha": "a8785cb4e7d25ae503fec78cc74e8e3d159d7c0e6a810ead9ea5df0fe30c310c"
  },
  "gym": {
   "ver": "1.19.1",
