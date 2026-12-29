@@ -1,70 +1,70 @@
 {
-  "pos": {
-    "ver": "1.78",
-    "notas": "Al cerrar turno se cierra la sesion para que entre el siguiente usuario, y el cajon se abre al tocar Cerrar turno\nTipo de cambio del dolar: puede quedar fijo por el administrador (Ajustes, Seguridad)\nEl aviso de salvaguarda ya no muestra cuanto dinero hay en el cajon",
-    "apk": "MaxselPOS-1.78.apk",
-    "apkSha": "1b9e811e03b1cf7b9892d33afb99cdc3e30f4957fa7dd1b301d79226aab743ac",
-    "win": "MaxselPOS-1.78-windows.zip",
-    "winSha": "00e0064c747ffe1a9a03a334c4a7b63c2a1d9a56f01669efc944d63a5cebfd8f"
-  },
-  "nube": {
-    "ver": "1.69",
-    "notas": "Al cerrar turno se cierra la sesion para que entre el siguiente usuario, y el cajon se abre al tocar Cerrar turno\nTipo de cambio del dolar: puede quedar fijo por el administrador (Ajustes, Seguridad)\nEl aviso de salvaguarda ya no muestra cuanto dinero hay en el cajon",
-    "apk": "MaxselPOS-Nube-1.69.apk",
-    "apkSha": "d5523247b563300ed477caf3391ca76e6fa6ecd9f0f27998616343ba4e719411",
-    "win": "MaxselPOS-Nube-1.69-windows.zip",
-    "winSha": "c410a9f095eb61be0f55e1fbbb1d4af67ec7626dec0581c38e687102ee358853"
-  },
-  "hotel": {
-    "ver": "1.52",
-    "notas": "Recuadro \"Por vencer\" en Habitaciones con la lista de rentas que vencen pronto, y actualizar el sistema desde fuera del hotel (Tailscale).",
-    "win": "MaxselHotel-1.52-windows.zip",
-    "winSha": "11f57a344b15da69e28e6d7a3a8132b1a4abfa9bb084eb30a055f218ff79db8d"
-  },
-  "motel": {
-    "ver": "1.5.4",
-    "notas": "Registro de huella desde la ventana del empleado, con la foto de cada lectura. Cada empleado checa con huella, con NIP o con los dos. Pantalla del checador. Formas de pago que acepta el motel.",
-    "win": "MaxselMotel-1.5.4-windows.zip",
-    "winSha": "76fda9459bde0171cd8f0bc5e1fab1846dc5e76f5670c35bb3a4086efdaaf488"
-  },
-  "carwash": {
-    "ver": "1.7.2",
-    "notas": "Membresías, Lavadores y Gastos por licencia; cierre de turno con ceros automáticos; datos de Maxsel siempre al final del ticket en letra chica.",
-    "win": "MaxselCarwash-1.7.2-windows.zip",
-    "winSha": "d8a7b66ea5ea1375036cb87ddc57296cee61367c13203bd15b006ec87c7183b8"
-  },
-  "parking": {
-    "ver": "2.7.3",
-    "notas": "Gastos solo por licencia, datos de Maxsel siempre en el ticket, cierre de turno con casillas en blanco = 0, sin fondo en dólares",
-    "win": "MaxselParking-2.7.3-windows.zip",
-    "winSha": "e49b28cd15b51d78141426619c67675e6eb2a03f8de8b3f8115ee8ad359d4d71"
-  },
-  "gym": {
-    "ver": "1.17.1",
-    "notas": "Nueva promoción Familiar: 3 o más integrantes con precio fijo por persona; cada integrante recibe su membresía. Promociones con precio fijo por plan.",
-    "win": "MaxselGimnasios-1.17.1-windows.zip",
-    "winSha": "1d371d26c54eca8d3bf17fe2be7637dd91564913f8b8ecc693a746c99f76dfb5"
-  },
-  "comedor": {
-    "ver": "4.14.1",
-    "win": "MaxselComedores-4.14.1-windows.zip",
-    "winSha": "6fa053307f0bd3ee23e04056ebc53e6bb322bd22eacea4a75608c1367a0800c8",
-    "notas": "Reportes con hora exacta y milisegundos; aviso de \"ya comió\" con segundos."
-  },
-  "foodpos": {
-    "ver": "2.0",
-    "notas": "Al cerrar turno se cierra la sesion y se abre el cajon. Tipo de cambio fijo por el administrador (opcional). El aviso de salvaguarda ya no muestra cuanto dinero hay en el cajon. Denominaciones visibles en Cortes de caja y en la nube. Permiso aparte para Salvaguarda de caja en perfiles. Cierre de turno con denominaciones (opcional, en Ajustes, Seguridad). Nueva forma de pago: Transferencia. Cajeros sin pantalla de Recibos ni reimpresion de tickets sin PIN de gerente. Cierre de turno sin pedir total de tarjeta. Formas de pago: se puede apagar Tarjeta o Dolares. Limite de efectivo en caja con salvaguarda y pantalla corregida en Android 15",
-    "apk": "BajaFoodPOS-2.0.apk",
-    "apkSha": "04d146ed6ffc7205e7fe3e7612a0284409efe28e0df6941758da1ae9d80dadcc",
-    "win": "BajaFoodPOS-2.0-windows.zip",
-    "winSha": "d31fea6ed7219ceea193d8aae8526481939ca91746bac8e9980f376f9d825782"
-  },
-  "foodposnube": {
-    "ver": "2.0",
-    "notas": "Al cerrar turno se cierra la sesion y se abre el cajon. Tipo de cambio fijo por el administrador (opcional). El aviso de salvaguarda ya no muestra cuanto dinero hay en el cajon. Denominaciones visibles en Cortes de caja y en la nube. Permiso aparte para Salvaguarda de caja en perfiles. Cierre de turno con denominaciones (opcional, en Ajustes, Seguridad). Nueva forma de pago: Transferencia. Cajeros sin pantalla de Recibos ni reimpresion de tickets sin PIN de gerente. Cierre de turno sin pedir total de tarjeta. Formas de pago: se puede apagar Tarjeta o Dolares. Limite de efectivo en caja con salvaguarda y pantalla corregida en Android 15",
-    "apk": "BajaFoodPOS-Nube-2.0.apk",
-    "apkSha": "582fdb9f4ed5510e85608ea06ca574bedd34543b2f0f883f5b68e8ff78b0e924",
-    "win": "BajaFoodPOS-Nube-2.0-windows.zip",
-    "winSha": "52859e8630a104aebf3203b89b68a2c41e3063a8657f76e3cdbcf5da77d915e1"
-  }
+ "pos": {
+  "ver": "1.78",
+  "notas": "Al cerrar turno se cierra la sesion para que entre el siguiente usuario, y el cajon se abre al tocar Cerrar turno\nTipo de cambio del dolar: puede quedar fijo por el administrador (Ajustes, Seguridad)\nEl aviso de salvaguarda ya no muestra cuanto dinero hay en el cajon",
+  "apk": "MaxselPOS-1.78.apk",
+  "apkSha": "1b9e811e03b1cf7b9892d33afb99cdc3e30f4957fa7dd1b301d79226aab743ac",
+  "win": "MaxselPOS-1.78-windows.zip",
+  "winSha": "00e0064c747ffe1a9a03a334c4a7b63c2a1d9a56f01669efc944d63a5cebfd8f"
+ },
+ "nube": {
+  "ver": "1.69",
+  "notas": "Al cerrar turno se cierra la sesion para que entre el siguiente usuario, y el cajon se abre al tocar Cerrar turno\nTipo de cambio del dolar: puede quedar fijo por el administrador (Ajustes, Seguridad)\nEl aviso de salvaguarda ya no muestra cuanto dinero hay en el cajon",
+  "apk": "MaxselPOS-Nube-1.69.apk",
+  "apkSha": "d5523247b563300ed477caf3391ca76e6fa6ecd9f0f27998616343ba4e719411",
+  "win": "MaxselPOS-Nube-1.69-windows.zip",
+  "winSha": "c410a9f095eb61be0f55e1fbbb1d4af67ec7626dec0581c38e687102ee358853"
+ },
+ "hotel": {
+  "ver": "1.52",
+  "notas": "Recuadro \"Por vencer\" en Habitaciones con la lista de rentas que vencen pronto, y actualizar el sistema desde fuera del hotel (Tailscale).",
+  "win": "MaxselHotel-1.52-windows.zip",
+  "winSha": "11f57a344b15da69e28e6d7a3a8132b1a4abfa9bb084eb30a055f218ff79db8d"
+ },
+ "motel": {
+  "ver": "1.5.4",
+  "notas": "Registro de huella desde la ventana del empleado, con la foto de cada lectura. Cada empleado checa con huella, con NIP o con los dos. Pantalla del checador. Formas de pago que acepta el motel.",
+  "win": "MaxselMotel-1.5.4-windows.zip",
+  "winSha": "76fda9459bde0171cd8f0bc5e1fab1846dc5e76f5670c35bb3a4086efdaaf488"
+ },
+ "carwash": {
+  "ver": "1.7.2",
+  "notas": "Membresías, Lavadores y Gastos por licencia; cierre de turno con ceros automáticos; datos de Maxsel siempre al final del ticket en letra chica.",
+  "win": "MaxselCarwash-1.7.2-windows.zip",
+  "winSha": "d8a7b66ea5ea1375036cb87ddc57296cee61367c13203bd15b006ec87c7183b8"
+ },
+ "parking": {
+  "ver": "2.7.3",
+  "notas": "Gastos solo por licencia, datos de Maxsel siempre en el ticket, cierre de turno con casillas en blanco = 0, sin fondo en dólares",
+  "win": "MaxselParking-2.7.3-windows.zip",
+  "winSha": "e49b28cd15b51d78141426619c67675e6eb2a03f8de8b3f8115ee8ad359d4d71"
+ },
+ "gym": {
+  "ver": "1.18.0",
+  "notas": "Reporte de ingresos y egresos por día y por turno (Excel y PDF, una hoja por mes) y corte por cajero con dinero en caja, entradas, salidas, departamentos y ganancia; también desde el celular.",
+  "win": "MaxselGimnasios-1.18.0-windows.zip",
+  "winSha": "07ea064121d91b67792277e165e10329a29bf6147788f43c677f059902b0f7ec"
+ },
+ "comedor": {
+  "ver": "4.14.1",
+  "win": "MaxselComedores-4.14.1-windows.zip",
+  "winSha": "6fa053307f0bd3ee23e04056ebc53e6bb322bd22eacea4a75608c1367a0800c8",
+  "notas": "Reportes con hora exacta y milisegundos; aviso de \"ya comió\" con segundos."
+ },
+ "foodpos": {
+  "ver": "2.0",
+  "notas": "Al cerrar turno se cierra la sesion y se abre el cajon. Tipo de cambio fijo por el administrador (opcional). El aviso de salvaguarda ya no muestra cuanto dinero hay en el cajon. Denominaciones visibles en Cortes de caja y en la nube. Permiso aparte para Salvaguarda de caja en perfiles. Cierre de turno con denominaciones (opcional, en Ajustes, Seguridad). Nueva forma de pago: Transferencia. Cajeros sin pantalla de Recibos ni reimpresion de tickets sin PIN de gerente. Cierre de turno sin pedir total de tarjeta. Formas de pago: se puede apagar Tarjeta o Dolares. Limite de efectivo en caja con salvaguarda y pantalla corregida en Android 15",
+  "apk": "BajaFoodPOS-2.0.apk",
+  "apkSha": "04d146ed6ffc7205e7fe3e7612a0284409efe28e0df6941758da1ae9d80dadcc",
+  "win": "BajaFoodPOS-2.0-windows.zip",
+  "winSha": "d31fea6ed7219ceea193d8aae8526481939ca91746bac8e9980f376f9d825782"
+ },
+ "foodposnube": {
+  "ver": "2.0",
+  "notas": "Al cerrar turno se cierra la sesion y se abre el cajon. Tipo de cambio fijo por el administrador (opcional). El aviso de salvaguarda ya no muestra cuanto dinero hay en el cajon. Denominaciones visibles en Cortes de caja y en la nube. Permiso aparte para Salvaguarda de caja en perfiles. Cierre de turno con denominaciones (opcional, en Ajustes, Seguridad). Nueva forma de pago: Transferencia. Cajeros sin pantalla de Recibos ni reimpresion de tickets sin PIN de gerente. Cierre de turno sin pedir total de tarjeta. Formas de pago: se puede apagar Tarjeta o Dolares. Limite de efectivo en caja con salvaguarda y pantalla corregida en Android 15",
+  "apk": "BajaFoodPOS-Nube-2.0.apk",
+  "apkSha": "582fdb9f4ed5510e85608ea06ca574bedd34543b2f0f883f5b68e8ff78b0e924",
+  "win": "BajaFoodPOS-Nube-2.0-windows.zip",
+  "winSha": "52859e8630a104aebf3203b89b68a2c41e3063a8657f76e3cdbcf5da77d915e1"
+ }
 }
