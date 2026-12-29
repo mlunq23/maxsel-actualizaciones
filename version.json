@@ -1,19 +1,19 @@
 {
   "pos": {
-    "ver": "1.73",
-    "notas": "Cierre de turno: opcion para pedir las denominaciones (billetes y monedas) en pesos y dolares; se activa en Ajustes, Seguridad\nNueva forma de pago: Transferencia",
-    "apk": "MaxselPOS-1.73.apk",
-    "apkSha": "fffe432acbef1cb8999498b35a61c1047eecf435ff4dfd5ee1903c43190c8f16",
-    "win": "MaxselPOS-1.73-windows.zip",
-    "winSha": "da835383778b18aaaa16a820710818fe45e6c930290c740a92923d5f894a2890"
+    "ver": "1.74",
+    "notas": "Perfiles: permiso aparte para la Salvaguarda de caja (quien lo tenga la hace o la autoriza con su PIN)\nCierre de turno con denominaciones (opcional) y forma de pago Transferencia",
+    "apk": "MaxselPOS-1.74.apk",
+    "apkSha": "aca153b8402e66971fec82da143acff02d9ca7e9b851a8637dc71d4162b05739",
+    "win": "MaxselPOS-1.74-windows.zip",
+    "winSha": "91bead66daa134315e2fd5c9a80ad6726bc2292b708473d095ac6a862d7e88f2"
   },
   "nube": {
-    "ver": "1.64",
-    "notas": "Cierre de turno: opcion para pedir las denominaciones (billetes y monedas) en pesos y dolares; se activa en Ajustes, Seguridad\nNueva forma de pago: Transferencia",
-    "apk": "MaxselPOS-Nube-1.64.apk",
-    "apkSha": "8401277f24796df610cf53920f835681247f6dbe559577a8bb047928e319c946",
-    "win": "MaxselPOS-Nube-1.64-windows.zip",
-    "winSha": "3faf2a92d602b279e7522dfda3208678f3e0a0d09be16545e2f9d72007bbe687"
+    "ver": "1.65",
+    "notas": "Perfiles: permiso aparte para la Salvaguarda de caja (quien lo tenga la hace o la autoriza con su PIN)\nCierre de turno con denominaciones (opcional) y forma de pago Transferencia",
+    "apk": "MaxselPOS-Nube-1.65.apk",
+    "apkSha": "9845ba42b03927d7b1ef66672e288359f570372aa6e83b1431d810d52164ea6e",
+    "win": "MaxselPOS-Nube-1.65-windows.zip",
+    "winSha": "293289bca283eb0003efd4a24037dd8acbbd6d904b0d5a6f64b5154fd23e7e7e"
   },
   "hotel": {
     "ver": "1.52",
