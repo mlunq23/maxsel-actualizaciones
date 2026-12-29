@@ -52,19 +52,19 @@
     "notas": "Reportes con hora exacta y milisegundos; aviso de \"ya comió\" con segundos."
   },
   "foodpos": {
-    "ver": "1.9",
-    "notas": "Denominaciones visibles en Cortes de caja y en la nube. Permiso aparte para Salvaguarda de caja en perfiles. Cierre de turno con denominaciones (opcional, en Ajustes, Seguridad). Nueva forma de pago: Transferencia. Cajeros sin pantalla de Recibos ni reimpresion de tickets sin PIN de gerente. Cierre de turno sin pedir total de tarjeta. Formas de pago: se puede apagar Tarjeta o Dolares. Limite de efectivo en caja con salvaguarda y pantalla corregida en Android 15",
-    "apk": "BajaFoodPOS-1.9.apk",
-    "apkSha": "d3647c87ac6709d09f5cad5b912ba03f417e5690e35c908e873e19adab9e8f9c",
-    "win": "BajaFoodPOS-1.9-windows.zip",
-    "winSha": "1d2e0d7f0415be6137d89bcf7f50c853d06bc4bc5f9c1a2b8fa8a3dff3622e54"
+    "ver": "2.0",
+    "notas": "Al cerrar turno se cierra la sesion y se abre el cajon. Tipo de cambio fijo por el administrador (opcional). El aviso de salvaguarda ya no muestra cuanto dinero hay en el cajon. Denominaciones visibles en Cortes de caja y en la nube. Permiso aparte para Salvaguarda de caja en perfiles. Cierre de turno con denominaciones (opcional, en Ajustes, Seguridad). Nueva forma de pago: Transferencia. Cajeros sin pantalla de Recibos ni reimpresion de tickets sin PIN de gerente. Cierre de turno sin pedir total de tarjeta. Formas de pago: se puede apagar Tarjeta o Dolares. Limite de efectivo en caja con salvaguarda y pantalla corregida en Android 15",
+    "apk": "BajaFoodPOS-2.0.apk",
+    "apkSha": "04d146ed6ffc7205e7fe3e7612a0284409efe28e0df6941758da1ae9d80dadcc",
+    "win": "BajaFoodPOS-2.0-windows.zip",
+    "winSha": "d31fea6ed7219ceea193d8aae8526481939ca91746bac8e9980f376f9d825782"
   },
   "foodposnube": {
-    "ver": "1.9",
-    "notas": "Denominaciones visibles en Cortes de caja y en la nube. Permiso aparte para Salvaguarda de caja en perfiles. Cierre de turno con denominaciones (opcional, en Ajustes, Seguridad). Nueva forma de pago: Transferencia. Cajeros sin pantalla de Recibos ni reimpresion de tickets sin PIN de gerente. Cierre de turno sin pedir total de tarjeta. Formas de pago: se puede apagar Tarjeta o Dolares. Limite de efectivo en caja con salvaguarda y pantalla corregida en Android 15",
-    "apk": "BajaFoodPOS-Nube-1.9.apk",
-    "apkSha": "556e31e8d2a9355db0485bce7bdf737fd44ea008c1e7fa7403995a8c88199d3c",
-    "win": "BajaFoodPOS-Nube-1.9-windows.zip",
-    "winSha": "473ef408524b0fd5484126cf93acad22fcdc7f554d57fcac4247826f43b7afc2"
+    "ver": "2.0",
+    "notas": "Al cerrar turno se cierra la sesion y se abre el cajon. Tipo de cambio fijo por el administrador (opcional). El aviso de salvaguarda ya no muestra cuanto dinero hay en el cajon. Denominaciones visibles en Cortes de caja y en la nube. Permiso aparte para Salvaguarda de caja en perfiles. Cierre de turno con denominaciones (opcional, en Ajustes, Seguridad). Nueva forma de pago: Transferencia. Cajeros sin pantalla de Recibos ni reimpresion de tickets sin PIN de gerente. Cierre de turno sin pedir total de tarjeta. Formas de pago: se puede apagar Tarjeta o Dolares. Limite de efectivo en caja con salvaguarda y pantalla corregida en Android 15",
+    "apk": "BajaFoodPOS-Nube-2.0.apk",
+    "apkSha": "582fdb9f4ed5510e85608ea06ca574bedd34543b2f0f883f5b68e8ff78b0e924",
+    "win": "BajaFoodPOS-Nube-2.0-windows.zip",
+    "winSha": "52859e8630a104aebf3203b89b68a2c41e3063a8657f76e3cdbcf5da77d915e1"
   }
 }
