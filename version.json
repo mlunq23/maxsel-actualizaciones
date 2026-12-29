@@ -22,10 +22,10 @@
   "winSha": "88e935ff67e59b84c20ce187c4add1c113aa3c73cf68f80f127e048e849b48da"
  },
  "motel": {
-  "ver": "1.5.4",
-  "notas": "Registro de huella desde la ventana del empleado, con la foto de cada lectura. Cada empleado checa con huella, con NIP o con los dos. Pantalla del checador. Formas de pago que acepta el motel.",
-  "win": "MaxselMotel-1.5.4-windows.zip",
-  "winSha": "76fda9459bde0171cd8f0bc5e1fab1846dc5e76f5670c35bb3a4086efdaaf488"
+  "ver": "1.5.5",
+  "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
+  "win": "MaxselMotel-1.5.5-windows.zip",
+  "winSha": "649c38de2d3685004f19d35bf27d5aa6c3ede60d7fff01c2cea878e0429dfde8"
  },
  "carwash": {
   "ver": "1.7.3",
