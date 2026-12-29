@@ -1,18 +1,20 @@
 {
-  "version": "3.2.0",
-  "fecha": "2026-11-27",
+  "version": "3.3.0",
+  "fecha": "2026-12-29",
   "notas": [
-    "Configuración reorganizada por grupos: Mi negocio, Ventas y cobro, Ticket, Usuarios, Equipos y Sistema, cada uno con sus funciones adentro"
+    "Salvaguarda de caja: tope de efectivo, retiro autorizado con usuario y contraseña, comprobante con folio SG y botón Salvaguarda",
+    "Perfiles de usuario: puestos (Cajero, Supervisor y los que crees) con permisos por casillas",
+    "Las entradas y salidas de efectivo se guardan al momento"
   ],
   "servidor": {
-    "url": "https://github.com/mlunq23/maxsel-actualizaciones/raw/main/maxsel-abarrotes/MaxselAbarrotes-Servidor-3.2.0.exe.gz",
-    "sha256": "1812ea0f8720ac062762f46f23ea4d34f0adfe07205a66b757d7e8d5be51a25b",
-    "tamano": 22952212
+    "url": "https://github.com/mlunq23/maxsel-actualizaciones/raw/main/maxsel-abarrotes/MaxselAbarrotes-Servidor-3.3.0.exe.gz",
+    "sha256": "3a7c131f36c0e77368796d645f858712fab55276c6f87874c54a5adfe236e56a",
+    "tamano": 22961595
   },
   "lanzador": {
-    "url": "https://github.com/mlunq23/maxsel-actualizaciones/raw/main/maxsel-abarrotes/MaxselAbarrotes-3.2.0.exe",
+    "url": "https://github.com/mlunq23/maxsel-actualizaciones/raw/main/maxsel-abarrotes/MaxselAbarrotes-3.3.0.exe",
     "sha256": "fcf60fe73c3b5b92090816c1f224923e4f740ab0ddaf09d72750b153e2d384fe",
     "tamano": 7149056
   },
-  "firma": "hRlGoVab8vmfaJqwSmKMT2Sgcw9DRnUQORQEPfSDk6Uao4V6FiAxEz0258FovXREtImF4oUO87HD4s2uJ1PmDA=="
+  "firma": "KzdWna/Fbw3GoLTHhZrG0ttrllVawzS+72czHGxzdXNhwj7+js9vC3FfOBc4t2+WV4BSZx+C3FbF/BCrkSf4DQ=="
 }
