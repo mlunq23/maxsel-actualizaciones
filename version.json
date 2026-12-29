@@ -16,10 +16,10 @@
     "winSha": "c410a9f095eb61be0f55e1fbbb1d4af67ec7626dec0581c38e687102ee358853"
   },
   "hotel": {
-    "ver": "1.55",
-    "notas": "Mover la fecha de pago (por ejemplo del 24 al 25) sin cobrar nada o cobrando los días de diferencia, sin generar interés moratorio.",
-    "win": "MaxselHotel-1.55-windows.zip",
-    "winSha": "6f423bb517eaab2ef4867de44081a92cad06a4f68146daf2d21244f169b9135f"
+    "ver": "1.56",
+    "notas": "Mantenimiento y limpieza se cierra solo al marcar la habitación reparada o lista en Habitaciones, y botón para cerrar de una vez los pendientes viejos.",
+    "win": "MaxselHotel-1.56-windows.zip",
+    "winSha": "8a8500c47dd4d91c9d869eade2e541f0d1bbfd74bbf3fb9744beff69552d381b"
   },
   "motel": {
     "ver": "1.5.5",
