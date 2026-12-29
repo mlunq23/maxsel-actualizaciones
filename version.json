@@ -40,10 +40,10 @@
   "winSha": "e49b28cd15b51d78141426619c67675e6eb2a03f8de8b3f8115ee8ad359d4d71"
  },
  "gym": {
-  "ver": "1.18.0",
-  "notas": "Reporte de ingresos y egresos por día y por turno (Excel y PDF, una hoja por mes) y corte por cajero con dinero en caja, entradas, salidas, departamentos y ganancia; también desde el celular.",
-  "win": "MaxselGimnasios-1.18.0-windows.zip",
-  "winSha": "07ea064121d91b67792277e165e10329a29bf6147788f43c677f059902b0f7ec"
+  "ver": "1.18.1",
+  "notas": "Corte por cajero más limpio en el celular: totales grandes arriba y listas plegables. Reporte de ingresos y egresos por día y turno en Excel y PDF.",
+  "win": "MaxselGimnasios-1.18.1-windows.zip",
+  "winSha": "22bed2948c6e3db37a6e2e02d0db799d8226b1d24e91001bcb467b874bed8c83"
  },
  "comedor": {
   "ver": "4.14.1",
