@@ -16,10 +16,10 @@
     "winSha": "c410a9f095eb61be0f55e1fbbb1d4af67ec7626dec0581c38e687102ee358853"
   },
   "hotel": {
-    "ver": "1.54",
-    "notas": "Cambiar la renta (tipo y precio) desde su próximo pago sin cobrar al momento, precio nuevo al cambiar de habitación, y perdonar adeudos sin sacar al huésped.",
-    "win": "MaxselHotel-1.54-windows.zip",
-    "winSha": "84f4334377b9e17dc543c569fb358500d745afd74f5fb2c96de0f4e789cc751e"
+    "ver": "1.55",
+    "notas": "Mover la fecha de pago (por ejemplo del 24 al 25) sin cobrar nada o cobrando los días de diferencia, sin generar interés moratorio.",
+    "win": "MaxselHotel-1.55-windows.zip",
+    "winSha": "6f423bb517eaab2ef4867de44081a92cad06a4f68146daf2d21244f169b9135f"
   },
   "motel": {
     "ver": "1.5.5",
