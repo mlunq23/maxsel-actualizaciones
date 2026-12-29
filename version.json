@@ -1,19 +1,19 @@
 {
   "pos": {
-    "ver": "1.72",
-    "notas": "Nueva forma de pago: Transferencia (se puede apagar en Ajustes, Seguridad, Formas de pago). Sale en el corte y en reportes\nCajeros: ya no ven Recibos ni reimprimen tickets sin PIN de gerente",
-    "apk": "MaxselPOS-1.72.apk",
-    "apkSha": "fc0c9588f856e4e76e0b2bd36ffb2c2309fd2e88830137b4de69b8b219b36834",
-    "win": "MaxselPOS-1.72-windows.zip",
-    "winSha": "bbe8ad802c8bf1f5f1314bcba165b58c096182b8fb9caa0ae5ad73fa731ff3a8"
+    "ver": "1.73",
+    "notas": "Cierre de turno: opcion para pedir las denominaciones (billetes y monedas) en pesos y dolares; se activa en Ajustes, Seguridad\nNueva forma de pago: Transferencia",
+    "apk": "MaxselPOS-1.73.apk",
+    "apkSha": "fffe432acbef1cb8999498b35a61c1047eecf435ff4dfd5ee1903c43190c8f16",
+    "win": "MaxselPOS-1.73-windows.zip",
+    "winSha": "da835383778b18aaaa16a820710818fe45e6c930290c740a92923d5f894a2890"
   },
   "nube": {
-    "ver": "1.63",
-    "notas": "Nueva forma de pago: Transferencia (se puede apagar en Ajustes, Seguridad, Formas de pago). Sale en el corte y en reportes\nCajeros: ya no ven Recibos ni reimprimen tickets sin PIN de gerente",
-    "apk": "MaxselPOS-Nube-1.63.apk",
-    "apkSha": "1d51521c16cc75db596c6fa34a2fa749a35f5bcaf39fc9663203a3f6d7e2b140",
-    "win": "MaxselPOS-Nube-1.63-windows.zip",
-    "winSha": "e3f1b22d350694f3a09e3cafd6379eed150d1a002c08c9c04c78649c262aa66d"
+    "ver": "1.64",
+    "notas": "Cierre de turno: opcion para pedir las denominaciones (billetes y monedas) en pesos y dolares; se activa en Ajustes, Seguridad\nNueva forma de pago: Transferencia",
+    "apk": "MaxselPOS-Nube-1.64.apk",
+    "apkSha": "8401277f24796df610cf53920f835681247f6dbe559577a8bb047928e319c946",
+    "win": "MaxselPOS-Nube-1.64-windows.zip",
+    "winSha": "3faf2a92d602b279e7522dfda3208678f3e0a0d09be16545e2f9d72007bbe687"
   },
   "hotel": {
     "ver": "1.52",
