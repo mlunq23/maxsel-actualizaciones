@@ -1,19 +1,19 @@
 {
   "pos": {
-    "ver": "1.75",
-    "notas": "Cortes de caja (tambien desde la nube): muestra las denominaciones que conto el cajero cuando esa opcion esta activada\nPermiso aparte para Salvaguarda de caja en perfiles",
-    "apk": "MaxselPOS-1.75.apk",
-    "apkSha": "2d712d3bee4a7763a74b56a3d77210aef2337d67ebc9919603b5745ba060ccd4",
-    "win": "MaxselPOS-1.75-windows.zip",
-    "winSha": "83a5fa09f972e77ca3b88d842ad12a83f240a3474928b66f341293c1fa84a8ca"
+    "ver": "1.78",
+    "notas": "Al cerrar turno se cierra la sesion para que entre el siguiente usuario, y el cajon se abre al tocar Cerrar turno\nTipo de cambio del dolar: puede quedar fijo por el administrador (Ajustes, Seguridad)\nEl aviso de salvaguarda ya no muestra cuanto dinero hay en el cajon",
+    "apk": "MaxselPOS-1.78.apk",
+    "apkSha": "1b9e811e03b1cf7b9892d33afb99cdc3e30f4957fa7dd1b301d79226aab743ac",
+    "win": "MaxselPOS-1.78-windows.zip",
+    "winSha": "00e0064c747ffe1a9a03a334c4a7b63c2a1d9a56f01669efc944d63a5cebfd8f"
   },
   "nube": {
-    "ver": "1.66",
-    "notas": "Cortes de caja (tambien desde la nube): muestra las denominaciones que conto el cajero cuando esa opcion esta activada\nPermiso aparte para Salvaguarda de caja en perfiles",
-    "apk": "MaxselPOS-Nube-1.66.apk",
-    "apkSha": "9b427d84cde39f38a83574b75b8c015ce97a68f75aef41081f18a13d636a249b",
-    "win": "MaxselPOS-Nube-1.66-windows.zip",
-    "winSha": "a946b01a9ffbc6534fd89f4e4a7d7b998ae1a23601ffcbe5a0a897d104cd8546"
+    "ver": "1.69",
+    "notas": "Al cerrar turno se cierra la sesion para que entre el siguiente usuario, y el cajon se abre al tocar Cerrar turno\nTipo de cambio del dolar: puede quedar fijo por el administrador (Ajustes, Seguridad)\nEl aviso de salvaguarda ya no muestra cuanto dinero hay en el cajon",
+    "apk": "MaxselPOS-Nube-1.69.apk",
+    "apkSha": "d5523247b563300ed477caf3391ca76e6fa6ecd9f0f27998616343ba4e719411",
+    "win": "MaxselPOS-Nube-1.69-windows.zip",
+    "winSha": "c410a9f095eb61be0f55e1fbbb1d4af67ec7626dec0581c38e687102ee358853"
   },
   "hotel": {
     "ver": "1.52",
