@@ -28,10 +28,10 @@
   "winSha": "76fda9459bde0171cd8f0bc5e1fab1846dc5e76f5670c35bb3a4086efdaaf488"
  },
  "carwash": {
-  "ver": "1.7.2",
-  "notas": "Membresías, Lavadores y Gastos por licencia; cierre de turno con ceros automáticos; datos de Maxsel siempre al final del ticket en letra chica.",
-  "win": "MaxselCarwash-1.7.2-windows.zip",
-  "winSha": "d8a7b66ea5ea1375036cb87ddc57296cee61367c13203bd15b006ec87c7183b8"
+  "ver": "1.7.3",
+  "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
+  "win": "MaxselCarwash-1.7.3-windows.zip",
+  "winSha": "da5b0d2d63eced75ff2221e8804a52df12e71fd06b097636215d067836e07cc7"
  },
  "parking": {
   "ver": "2.7.3",
