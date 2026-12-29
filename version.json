@@ -1,19 +1,19 @@
 {
   "pos": {
-    "ver": "1.70",
-    "notas": "Cierre de turno: ya no pide el total de tarjeta; solo el efectivo contado (dolares en blanco cuentan como 0)\nFormas de pago: en Ajustes, Seguridad, se puede apagar Tarjeta o Dolares para que no aparezcan al cobrar",
-    "apk": "MaxselPOS-1.70.apk",
-    "apkSha": "3a7583135c9a7fa3ea597d09625d015fde3f66e6aa059221530c0f3b8701caee",
-    "win": "MaxselPOS-1.70-windows.zip",
-    "winSha": "65f7b234a2b8eed37405ba5a782683b163f59daffbd0584fcad55ecb3320c6e7"
+    "ver": "1.71",
+    "notas": "Cajeros: ya no ven la pantalla de Recibos ni pueden reimprimir o reenviar tickets anteriores; reimprimir pide el PIN de gerente o administrador (se puede cambiar en Ajustes, Perfiles)",
+    "apk": "MaxselPOS-1.71.apk",
+    "apkSha": "a986d67c421e881fa218f1f93e458035ef1b8d47d23246bbcb8fb0a04ac35631",
+    "win": "MaxselPOS-1.71-windows.zip",
+    "winSha": "74794f35c1fa0819020278e9af20447f6f0d4a2ed1470cd7ef820b2129281258"
   },
   "nube": {
-    "ver": "1.61",
-    "notas": "Cierre de turno: ya no pide el total de tarjeta; solo el efectivo contado (dolares en blanco cuentan como 0)\nFormas de pago: en Ajustes, Seguridad, se puede apagar Tarjeta o Dolares para que no aparezcan al cobrar",
-    "apk": "MaxselPOS-Nube-1.61.apk",
-    "apkSha": "4bcaf7227982b81384a54d98dcbc42cf8a09bbe8978fdb49fc8072c2caf44ba8",
-    "win": "MaxselPOS-Nube-1.61-windows.zip",
-    "winSha": "65bcd81fb6e668ae122c625694a1034177253462ec0d1b8efde78ec4659e27e0"
+    "ver": "1.62",
+    "notas": "Cajeros: ya no ven la pantalla de Recibos ni pueden reimprimir o reenviar tickets anteriores; reimprimir pide el PIN de gerente o administrador (se puede cambiar en Ajustes, Perfiles)",
+    "apk": "MaxselPOS-Nube-1.62.apk",
+    "apkSha": "1dedefc7c1837a37e113904d956dd4f2240ef67fe04d405b86c35bcbe98fc97b",
+    "win": "MaxselPOS-Nube-1.62-windows.zip",
+    "winSha": "3aea37794e9a6b7bc141005ecd3f2a48d19edbaae8a542ee8d290d9c4923f11e"
   },
   "hotel": {
     "ver": "1.52",
