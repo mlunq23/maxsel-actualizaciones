@@ -46,10 +46,10 @@
     "winSha": "e62f0012f25bd705a91dbc087347cd04643df86a0729d94fa1976d5aef244f0f"
   },
   "comedor": {
-    "ver": "4.18.0",
-    "win": "MaxselComedores-4.18.0-windows.zip",
-    "winSha": "772f9dde6994b8abdbe0de21db043c41f2532c2617ff246cefdffd71d767a57a",
-    "notas": "Cajas remotas por internet, sigue cobrando sin conexión con folios por caja, turno por computadora, nube en un botón, menús agrupados, reporte para cobrar los subsidios a la empresa, kiosko según licencia."
+    "ver": "4.18.1",
+    "win": "MaxselComedores-4.18.1-windows.zip",
+    "winSha": "9724a14e3807671fb6a4110ea3c8764dd323e05375945eef92f233f8c3aeb96b",
+    "notas": "Probado con 2 años de operación. Cajas remotas, sigue cobrando sin conexión, folios por caja, nube en un botón, menús agrupados, reporte para cobrar subsidios, kiosko según licencia."
   },
   "foodpos": {
     "ver": "2.0",
