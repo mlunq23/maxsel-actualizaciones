@@ -46,10 +46,10 @@
     "winSha": "e62f0012f25bd705a91dbc087347cd04643df86a0729d94fa1976d5aef244f0f"
   },
   "comedor": {
-    "ver": "4.15.0",
-    "win": "MaxselComedores-4.15.0-windows.zip",
-    "winSha": "b1b8ecee142f7ca8f24e6ad3bb3668b8c7a85fac811e117e3f0bef7be0920478",
-    "notas": "Salvaguarda de caja: al llegar al tope de efectivo el sistema pide el retiro con el PIN del administrador antes de seguir cobrando; el retiro sale en el corte."
+    "ver": "4.16.1",
+    "win": "MaxselComedores-4.16.1-windows.zip",
+    "winSha": "a14988397cb3c078148ca5d4effac59afb151a6e22a21f4af5a669a008c047b5",
+    "notas": "Tienda sin botones (buscador con lista) y lista de la compra más grande, credenciales 032D → 32, tope de 2 por credencial con contraseña de autorización, varios subsidios en una compra, reporte de ventas por producto y equipo en reportes."
   },
   "foodpos": {
     "ver": "2.0",
