@@ -1,19 +1,19 @@
 {
  "pos": {
-  "ver": "1.83",
-  "notas": "Primera venta del turno: la impresora y el cajon se preparan al entrar y se reintenta si falla\nPIN: ya no se pierden numeros al teclear rapido\nAbrir turno sin preguntar fondo ni dolar (Ajustes, Permisos y seguridad)\nEl dolar se cambia desde el telefono y llega a la caja al momento\nSalvaguarda de caja por denominaciones: billetes y monedas, sale en el comprobante y en el corte\nVenta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
-  "apk": "MaxselPOS-1.83.apk",
-  "apkSha": "a1a89957909bc8368c086bfee58ce3c55dfda6f6d2fe4b89d14d6263622fe8e2",
-  "win": "MaxselPOS-1.83-windows.zip",
-  "winSha": "c46a4f0e9460e407d75128bf17f81b52379eea13cda12088bd2f623ad076a57a"
+  "ver": "1.84",
+  "notas": "Pago mixto: boton Mixto al cobrar, con la cantidad de cada forma de pago\nPrimera venta del turno: la impresora y el cajon se preparan al entrar y se reintenta si falla\nPIN: ya no se pierden numeros al teclear rapido\nAbrir turno sin preguntar fondo ni dolar (Ajustes, Permisos y seguridad)\nEl dolar se cambia desde el telefono y llega a la caja al momento\nSalvaguarda de caja por denominaciones: billetes y monedas, sale en el comprobante y en el corte\nVenta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
+  "apk": "MaxselPOS-1.84.apk",
+  "apkSha": "c276d465d670d266b0e59527dd50432f940efb2696085ca2858818ff275c18df",
+  "win": "MaxselPOS-1.84-windows.zip",
+  "winSha": "5c4c8996678688e4caf6f8fcd2f25f43f86fe261c30fbd04eb6a54d7349d3789"
  },
  "nube": {
-  "ver": "1.74",
-  "notas": "Primera venta del turno: la impresora y el cajon se preparan al entrar y se reintenta si falla\nPIN: ya no se pierden numeros al teclear rapido\nAbrir turno sin preguntar fondo ni dolar (Ajustes, Permisos y seguridad)\nEl dolar se cambia desde el telefono y llega a la caja al momento\nSalvaguarda de caja por denominaciones: billetes y monedas, sale en el comprobante y en el corte\nVenta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
-  "apk": "MaxselPOS-Nube-1.74.apk",
-  "apkSha": "a0e4785506911006726752943e232a69050c35d4da5dd160c202b143d1cf7cb5",
-  "win": "MaxselPOS-Nube-1.74-windows.zip",
-  "winSha": "201b0ac06b12a54e54c54d61a82a777430d2ec2bee05476eb5c241075d8d4430"
+  "ver": "1.75",
+  "notas": "Pago mixto: boton Mixto al cobrar, con la cantidad de cada forma de pago\nPrimera venta del turno: la impresora y el cajon se preparan al entrar y se reintenta si falla\nPIN: ya no se pierden numeros al teclear rapido\nAbrir turno sin preguntar fondo ni dolar (Ajustes, Permisos y seguridad)\nEl dolar se cambia desde el telefono y llega a la caja al momento\nSalvaguarda de caja por denominaciones: billetes y monedas, sale en el comprobante y en el corte\nVenta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
+  "apk": "MaxselPOS-Nube-1.75.apk",
+  "apkSha": "96ae001164a4d8ac2d74e9d74269f1745f9e3c124ad16ed1e3ca55d49ab6c3a0",
+  "win": "MaxselPOS-Nube-1.75-windows.zip",
+  "winSha": "9101d1f0842b567f16a953c90b04cd39ca756c1aba94a97a62d9ad994b42c1a7"
  },
  "hotel": {
   "ver": "1.56",
@@ -52,19 +52,19 @@
   "notas": "Corte de caja detallado (pantalla y ticket) con checada tarjeta, vales, anotados y venta total por formas de pago; corte por cajero; botón ANOTADO para empleados sin tarjeta."
  },
  "foodpos": {
-  "ver": "2.4",
-  "notas": "Primera venta del turno: la impresora y el cajon se preparan al entrar y se reintenta si falla\nPIN: ya no se pierden numeros al teclear rapido\nAbrir turno sin preguntar fondo ni dolar (Ajustes, Permisos y seguridad)\nEl dolar se cambia desde el telefono y llega a la caja al momento\nSalvaguarda de caja por denominaciones: billetes y monedas, sale en el comprobante y en el corte\nVenta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
-  "apk": "BajaFoodPOS-2.4.apk",
-  "apkSha": "e0d2c7fa8e5bd7f18e2aac3fe3fad3f094146596d80ca5cd98be79076b755b0d",
-  "win": "BajaFoodPOS-2.4-windows.zip",
-  "winSha": "23e4db9cd2690b313a80e1311730fc51b1ae7829c300cb3cc60cb8e10d166ec2"
+  "ver": "2.5",
+  "notas": "Pago mixto: boton Mixto al cobrar, con la cantidad de cada forma de pago\nPrimera venta del turno: la impresora y el cajon se preparan al entrar y se reintenta si falla\nPIN: ya no se pierden numeros al teclear rapido\nAbrir turno sin preguntar fondo ni dolar (Ajustes, Permisos y seguridad)\nEl dolar se cambia desde el telefono y llega a la caja al momento\nSalvaguarda de caja por denominaciones: billetes y monedas, sale en el comprobante y en el corte\nVenta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
+  "apk": "BajaFoodPOS-2.5.apk",
+  "apkSha": "59e64213c10538c7052459bf475b88224fbd1fc38ed4f885c5265392518e57e1",
+  "win": "BajaFoodPOS-2.5-windows.zip",
+  "winSha": "d0971d7eab2be37c17fa2bda12b9016ca62f90e784f210512e6577316e7412a4"
  },
  "foodposnube": {
-  "ver": "2.4",
-  "notas": "Primera venta del turno: la impresora y el cajon se preparan al entrar y se reintenta si falla\nPIN: ya no se pierden numeros al teclear rapido\nAbrir turno sin preguntar fondo ni dolar (Ajustes, Permisos y seguridad)\nEl dolar se cambia desde el telefono y llega a la caja al momento\nSalvaguarda de caja por denominaciones: billetes y monedas, sale en el comprobante y en el corte\nVenta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
-  "apk": "BajaFoodPOS-Nube-2.4.apk",
-  "apkSha": "a27b1c3178ec59e5d4dddc828aded6fabb92d7fa1641aaa3b95a73fe27730996",
-  "win": "BajaFoodPOS-Nube-2.4-windows.zip",
-  "winSha": "aa92ecded04b93185d68711c6d3c55860ff6b2592f4e001300f96c02f268d87e"
+  "ver": "2.5",
+  "notas": "Pago mixto: boton Mixto al cobrar, con la cantidad de cada forma de pago\nPrimera venta del turno: la impresora y el cajon se preparan al entrar y se reintenta si falla\nPIN: ya no se pierden numeros al teclear rapido\nAbrir turno sin preguntar fondo ni dolar (Ajustes, Permisos y seguridad)\nEl dolar se cambia desde el telefono y llega a la caja al momento\nSalvaguarda de caja por denominaciones: billetes y monedas, sale en el comprobante y en el corte\nVenta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
+  "apk": "BajaFoodPOS-Nube-2.5.apk",
+  "apkSha": "33db4ef2cec11c7ed040e081fd88f9b028ae63393bc93543512b77c3a3382430",
+  "win": "BajaFoodPOS-Nube-2.5-windows.zip",
+  "winSha": "b79a9df7000ed145647f8120d7cf17f8aed8f773e07a60498c16647a2ef21517"
  }
 }
