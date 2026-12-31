@@ -1,70 +1,70 @@
 {
-  "pos": {
-    "ver": "1.80",
-    "notas": "Venta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
-    "apk": "MaxselPOS-1.80.apk",
-    "apkSha": "da67cfdf5fd5e7d7dd9e4248af09cb9ee608c1f05924476722a891dade4e564e",
-    "win": "MaxselPOS-1.80-windows.zip",
-    "winSha": "15089bf265f93556daa573e2df2d344a6328aef2b05e8f92dcc54817316be817"
-  },
-  "nube": {
-    "ver": "1.71",
-    "notas": "Venta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
-    "apk": "MaxselPOS-Nube-1.71.apk",
-    "apkSha": "d3fbf20b9dee57441c4b4980ee51d6b18f0823cb0442fc7160ca2be84b1e9633",
-    "win": "MaxselPOS-Nube-1.71-windows.zip",
-    "winSha": "4efdb6c24920ef1b6fa4f64f95e235111a91dc13d845a90a0546d7876db99d7f"
-  },
-  "hotel": {
-    "ver": "1.56",
-    "notas": "Mantenimiento y limpieza se cierra solo al marcar la habitación reparada o lista en Habitaciones, y botón para cerrar de una vez los pendientes viejos.",
-    "win": "MaxselHotel-1.56-windows.zip",
-    "winSha": "8a8500c47dd4d91c9d869eade2e541f0d1bbfd74bbf3fb9744beff69552d381b"
-  },
-  "motel": {
-    "ver": "1.5.6",
-    "notas": "Ya se pueden eliminar usuarios, usuarios de mantenimiento, empleados y personal de limpieza. Su historial se conserva.",
-    "win": "MaxselMotel-1.5.6-windows.zip",
-    "winSha": "aae1a628d8fe755150ea2367a3eb41739eb2838bcb65e23b0f975e9643d54e67"
-  },
-  "carwash": {
-    "ver": "1.7.3",
-    "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
-    "win": "MaxselCarwash-1.7.3-windows.zip",
-    "winSha": "da5b0d2d63eced75ff2221e8804a52df12e71fd06b097636215d067836e07cc7"
-  },
-  "parking": {
-    "ver": "2.7.4",
-    "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
-    "win": "MaxselParking-2.7.4-windows.zip",
-    "winSha": "f77d4713d4415b6df859d72aa549418c7b7fe8c930cf2cd4c97c60818c490f53"
-  },
-  "gym": {
-    "ver": "1.19.1",
-    "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
-    "win": "MaxselGimnasios-1.19.1-windows.zip",
-    "winSha": "e62f0012f25bd705a91dbc087347cd04643df86a0729d94fa1976d5aef244f0f"
-  },
-  "comedor": {
-    "ver": "4.19.0",
-    "win": "MaxselComedores-4.19.0-windows.zip",
-    "winSha": "db4be71c5b1330490dfcf8b9a8dd0ec9ff5d260711cdd40f9aceadbc1dee59f6",
-    "notas": "Corte de caja detallado (pantalla y ticket) con checada tarjeta, vales, anotados y venta total por formas de pago; corte por cajero; botón ANOTADO para empleados sin tarjeta."
-  },
-  "foodpos": {
-    "ver": "2.1",
-    "notas": "Venta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
-    "apk": "BajaFoodPOS-2.1.apk",
-    "apkSha": "8d1fe3daae1b2d0605f6d0ecf6d8987d4df974d142e4836fb4224e7e4ca2270f",
-    "win": "BajaFoodPOS-2.1-windows.zip",
-    "winSha": "308c1f16af33529a1b4dd7205e74524011f1883cbed4ece932cd455a6465f049"
-  },
-  "foodposnube": {
-    "ver": "2.1",
-    "notas": "Venta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
-    "apk": "BajaFoodPOS-Nube-2.1.apk",
-    "apkSha": "c791602a054369a79765e2267ff60b5eae8ac284f2b32834d8a3ccc7e3e76ff7",
-    "win": "BajaFoodPOS-Nube-2.1-windows.zip",
-    "winSha": "5f0f4a7a8d28086ed0552e81f4599c65a24eea6b44a1dbfefaf519841e3a5f8a"
-  }
+ "pos": {
+  "ver": "1.83",
+  "notas": "Primera venta del turno: la impresora y el cajon se preparan al entrar y se reintenta si falla\nPIN: ya no se pierden numeros al teclear rapido\nAbrir turno sin preguntar fondo ni dolar (Ajustes, Permisos y seguridad)\nEl dolar se cambia desde el telefono y llega a la caja al momento\nSalvaguarda de caja por denominaciones: billetes y monedas, sale en el comprobante y en el corte\nVenta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
+  "apk": "MaxselPOS-1.83.apk",
+  "apkSha": "a1a89957909bc8368c086bfee58ce3c55dfda6f6d2fe4b89d14d6263622fe8e2",
+  "win": "MaxselPOS-1.83-windows.zip",
+  "winSha": "c46a4f0e9460e407d75128bf17f81b52379eea13cda12088bd2f623ad076a57a"
+ },
+ "nube": {
+  "ver": "1.74",
+  "notas": "Primera venta del turno: la impresora y el cajon se preparan al entrar y se reintenta si falla\nPIN: ya no se pierden numeros al teclear rapido\nAbrir turno sin preguntar fondo ni dolar (Ajustes, Permisos y seguridad)\nEl dolar se cambia desde el telefono y llega a la caja al momento\nSalvaguarda de caja por denominaciones: billetes y monedas, sale en el comprobante y en el corte\nVenta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
+  "apk": "MaxselPOS-Nube-1.74.apk",
+  "apkSha": "a0e4785506911006726752943e232a69050c35d4da5dd160c202b143d1cf7cb5",
+  "win": "MaxselPOS-Nube-1.74-windows.zip",
+  "winSha": "201b0ac06b12a54e54c54d61a82a777430d2ec2bee05476eb5c241075d8d4430"
+ },
+ "hotel": {
+  "ver": "1.56",
+  "notas": "Mantenimiento y limpieza se cierra solo al marcar la habitación reparada o lista en Habitaciones, y botón para cerrar de una vez los pendientes viejos.",
+  "win": "MaxselHotel-1.56-windows.zip",
+  "winSha": "8a8500c47dd4d91c9d869eade2e541f0d1bbfd74bbf3fb9744beff69552d381b"
+ },
+ "motel": {
+  "ver": "1.5.6",
+  "notas": "Ya se pueden eliminar usuarios, usuarios de mantenimiento, empleados y personal de limpieza. Su historial se conserva.",
+  "win": "MaxselMotel-1.5.6-windows.zip",
+  "winSha": "aae1a628d8fe755150ea2367a3eb41739eb2838bcb65e23b0f975e9643d54e67"
+ },
+ "carwash": {
+  "ver": "1.7.3",
+  "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
+  "win": "MaxselCarwash-1.7.3-windows.zip",
+  "winSha": "da5b0d2d63eced75ff2221e8804a52df12e71fd06b097636215d067836e07cc7"
+ },
+ "parking": {
+  "ver": "2.7.4",
+  "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
+  "win": "MaxselParking-2.7.4-windows.zip",
+  "winSha": "f77d4713d4415b6df859d72aa549418c7b7fe8c930cf2cd4c97c60818c490f53"
+ },
+ "gym": {
+  "ver": "1.19.1",
+  "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
+  "win": "MaxselGimnasios-1.19.1-windows.zip",
+  "winSha": "e62f0012f25bd705a91dbc087347cd04643df86a0729d94fa1976d5aef244f0f"
+ },
+ "comedor": {
+  "ver": "4.19.0",
+  "win": "MaxselComedores-4.19.0-windows.zip",
+  "winSha": "db4be71c5b1330490dfcf8b9a8dd0ec9ff5d260711cdd40f9aceadbc1dee59f6",
+  "notas": "Corte de caja detallado (pantalla y ticket) con checada tarjeta, vales, anotados y venta total por formas de pago; corte por cajero; botón ANOTADO para empleados sin tarjeta."
+ },
+ "foodpos": {
+  "ver": "2.4",
+  "notas": "Primera venta del turno: la impresora y el cajon se preparan al entrar y se reintenta si falla\nPIN: ya no se pierden numeros al teclear rapido\nAbrir turno sin preguntar fondo ni dolar (Ajustes, Permisos y seguridad)\nEl dolar se cambia desde el telefono y llega a la caja al momento\nSalvaguarda de caja por denominaciones: billetes y monedas, sale en el comprobante y en el corte\nVenta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
+  "apk": "BajaFoodPOS-2.4.apk",
+  "apkSha": "e0d2c7fa8e5bd7f18e2aac3fe3fad3f094146596d80ca5cd98be79076b755b0d",
+  "win": "BajaFoodPOS-2.4-windows.zip",
+  "winSha": "23e4db9cd2690b313a80e1311730fc51b1ae7829c300cb3cc60cb8e10d166ec2"
+ },
+ "foodposnube": {
+  "ver": "2.4",
+  "notas": "Primera venta del turno: la impresora y el cajon se preparan al entrar y se reintenta si falla\nPIN: ya no se pierden numeros al teclear rapido\nAbrir turno sin preguntar fondo ni dolar (Ajustes, Permisos y seguridad)\nEl dolar se cambia desde el telefono y llega a la caja al momento\nSalvaguarda de caja por denominaciones: billetes y monedas, sale en el comprobante y en el corte\nVenta minima configurable (Ajustes, Seguridad)\nCorte de caja en PDF: ver, guardar y enviar por WhatsApp o correo\nAl llegar al limite de efectivo la caja no deja cobrar hasta hacer la salvaguarda\nEntrada con PIN: ya no se pierden numeros al teclear rapido y se borran solos los que quedan a medias\nLa consulta desde el telefono se actualiza sola en Cortes, Reportes y Alertas",
+  "apk": "BajaFoodPOS-Nube-2.4.apk",
+  "apkSha": "a27b1c3178ec59e5d4dddc828aded6fabb92d7fa1641aaa3b95a73fe27730996",
+  "win": "BajaFoodPOS-Nube-2.4-windows.zip",
+  "winSha": "aa92ecded04b93185d68711c6d3c55860ff6b2592f4e001300f96c02f268d87e"
+ }
 }
