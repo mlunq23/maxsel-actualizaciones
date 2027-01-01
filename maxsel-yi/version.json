@@ -1,11 +1,11 @@
 {
-  "exe": "https://raw.githubusercontent.com/mlunq23/maxsel-actualizaciones/main/maxsel-yi/MaxselYI-4.45.exe",
-  "fecha": "2026-12-27",
-  "firma": "3436f1b03c6be5ea6be355e5a4d61c187d4a255d7a8e411a7f8eb42e6a97d62232967aea7d03334ebb73e89a4dc79ce0eca1201b33104a831e815fec0d81140f",
+  "exe": "https://raw.githubusercontent.com/mlunq23/maxsel-actualizaciones/main/maxsel-yi/MaxselYI-4.46.exe",
+  "fecha": "2026-12-31",
+  "firma": "bba413dcaffdbdf0d80ef43ba150e81fbd3cb890e303799555f9e7ae9fcb7790b66e1115d2676df13340b7dd3f96d5f2df35e103e9bf493f99f14a7396b24f0c",
   "notas": [
-    "Solo el administrador (o quien tenga el permiso) puede cancelar ventas a domicilio; incluye todo lo de la 4.44"
+    "Elegir desde Configuración qué formas de pago acepta el negocio"
   ],
-  "sha256": "8fd0f943ec848626af4aefad78124c50a81a351b5baab8d3d42dcf3e07e50965",
-  "tamano": 14243840,
-  "version": "4.45"
+  "sha256": "fd0d677038139591f0edf95aea12e03a8ddf59b920d66c6df522c4508e761143",
+  "tamano": 14851584,
+  "version": "4.46"
 }

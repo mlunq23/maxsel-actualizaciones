@@ -1,13 +1,11 @@
 {
-  "exe": "https://github.com/mlunq23/maxsel-actualizaciones/raw/main/maxsel-tech/MaxselTech-2.9.exe",
-  "fecha": "2026-11-03",
-  "firma": "fdf4de2e25a48387180e2a7e9467d55bb6e5adc364d1493739daeaa4fb6379e3cda23e47c61d5d771de8117bc9e2086264adc1403ad34bb85bfa307a17a8db04",
+  "exe": "https://github.com/mlunq23/maxsel-actualizaciones/raw/main/maxsel-tech/MaxselTech-2.10.exe",
+  "fecha": "2026-12-31",
+  "firma": "d09caf641921dc426c3a72463424ee20ad490a556ed66bee51de6dd79326816a11560ce7838f503d8723ee29de635bc92ee72330cf80c813446e961de439f20d",
   "notas": [
-    "Clientes: base de datos con el historial de compras de cada cliente",
-    "Recuperar contraseña con la clave de Maxsel",
-    "Monitor del celular, acceso sin app, historial por serie y semáforo de días"
+    "Elegir desde Configuración qué formas de pago acepta el negocio"
   ],
-  "sha256": "44faeec4a1596341a29dfa9df42fcf6270b3e2941a628e578f5604cc3b5950bc",
-  "tamano": 13572096,
-  "version": "2.9"
+  "sha256": "429760f0adfe0dbbd592a154c053ce86c16d2bb26fad4646ec3c467a6f7b68ef",
+  "tamano": 14207488,
+  "version": "2.10"
 }
