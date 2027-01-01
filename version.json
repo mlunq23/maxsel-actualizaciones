@@ -16,10 +16,10 @@
   "winSha": "403254edd70522a8592e5b8030b7cd569ad964fa3cde4f19838512170b39d2e2"
  },
  "hotel": {
-  "ver": "1.56",
-  "notas": "Mantenimiento y limpieza se cierra solo al marcar la habitación reparada o lista en Habitaciones, y botón para cerrar de una vez los pendientes viejos.",
-  "win": "MaxselHotel-1.56-windows.zip",
-  "winSha": "8a8500c47dd4d91c9d869eade2e541f0d1bbfd74bbf3fb9744beff69552d381b"
+  "ver": "1.57",
+  "notas": "Formas de pago: en Configuración se elige cuáles acepta el negocio (efectivo, dólares, tarjeta, transferencia). Las apagadas ya no aparecen al cobrar.",
+  "win": "MaxselHotel-1.57-windows.zip",
+  "winSha": "4eb6b54822a54f15ef9d57fe8849c11c2fcf6da64c32937c647eb0140c730ddb"
  },
  "motel": {
   "ver": "1.5.6",
@@ -28,28 +28,28 @@
   "winSha": "aae1a628d8fe755150ea2367a3eb41739eb2838bcb65e23b0f975e9643d54e67"
  },
  "carwash": {
-  "ver": "1.7.3",
-  "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
-  "win": "MaxselCarwash-1.7.3-windows.zip",
-  "winSha": "da5b0d2d63eced75ff2221e8804a52df12e71fd06b097636215d067836e07cc7"
+  "ver": "1.7.4",
+  "notas": "Formas de pago: en Configuración se elige cuáles acepta el negocio (efectivo, dólares, tarjeta, transferencia). Las apagadas ya no aparecen al cobrar.",
+  "win": "MaxselCarwash-1.7.4-windows.zip",
+  "winSha": "cc9cf814601366741768839c69925b31444f4ca141f8efd373e92b667836cc3b"
  },
  "parking": {
-  "ver": "2.7.4",
-  "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
-  "win": "MaxselParking-2.7.4-windows.zip",
-  "winSha": "f77d4713d4415b6df859d72aa549418c7b7fe8c930cf2cd4c97c60818c490f53"
+  "ver": "2.7.5",
+  "notas": "Formas de pago: en Configuración se elige cuáles acepta el negocio (efectivo, dólares, tarjeta, transferencia, terminal Mercado Pago). Las apagadas ya no aparecen al cobrar.",
+  "win": "MaxselParking-2.7.5-windows.zip",
+  "winSha": "b8178d240f1073146cc0843935f25df4a88db1d1b225583d9974e2e4a91bd4ce"
  },
  "gym": {
-  "ver": "1.19.1",
-  "notas": "Salvaguarda de caja: al llegar al tope de efectivo pide el retiro autorizado antes de seguir cobrando. Perfiles de usuario: puestos con sus permisos para asignar a cada usuario.",
-  "win": "MaxselGimnasios-1.19.1-windows.zip",
-  "winSha": "e62f0012f25bd705a91dbc087347cd04643df86a0729d94fa1976d5aef244f0f"
+  "ver": "1.20.0",
+  "notas": "Formas de pago: en Configuración se elige cuáles acepta el negocio (efectivo, dólares, tarjeta, transferencia). Las apagadas ya no aparecen al cobrar.",
+  "win": "MaxselGimnasios-1.20.0-windows.zip",
+  "winSha": "c75a9bd3c92d78d4aa6b43bddd9ab533581bcbba57591085e950b8fc43b71bae"
  },
  "comedor": {
-  "ver": "4.19.0",
-  "win": "MaxselComedores-4.19.0-windows.zip",
-  "winSha": "db4be71c5b1330490dfcf8b9a8dd0ec9ff5d260711cdd40f9aceadbc1dee59f6",
-  "notas": "Corte de caja detallado (pantalla y ticket) con checada tarjeta, vales, anotados y venta total por formas de pago; corte por cajero; botón ANOTADO para empleados sin tarjeta."
+  "ver": "4.20.0",
+  "notas": "Perfiles de usuario: puestos con sus permisos (Cajero, Supervisor y los que usted cree) para asignar a cada persona. Los usuarios que ya tenía pasan solos a su perfil.",
+  "win": "MaxselComedores-4.20.0-windows.zip",
+  "winSha": "c46a930d4b581dca9d32f950c2618e371555ab6e9ffc0660ea2c6b5d7eb60935"
  },
  "foodpos": {
   "ver": "2.7",
